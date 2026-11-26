@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pringital Bulletin · 26 Nov</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap">
+<style>
+/* VOICE: a radio bulletin card that belongs to the paper page. IDEA: a newsroom studio slip. PICTURE: the round play disc. COLOUR: Mist Blue with Pringital red. TYPE/LAYOUT: Montserrat, one column. */
+:root{color-scheme:light;--bg:#F6F8FA;--card:#fff;--ink:#1E2630;--muted:#535C68;--red:#D32F2F;--blue:#1F3F7A;--tint:#FDECEC;--rule:#E1E6EC;--hl:#FFF4C2}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0B0F14;--card:#1E2630;--ink:#E4E9EF;--muted:#B3BDC9;--tint:#3A2224;--rule:#3A4553;--hl:#3C3720;--blue:#9DBCE8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,Arial,sans-serif;padding:24px max(16px,4vw) 48px}
+.wrap{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+.top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-weight:800;font-size:12px;color:var(--muted);border-bottom:3px solid var(--ink);padding-bottom:8px}
+.top .live{color:var(--red)}
+h1{margin:0;text-align:center;line-height:1.05}
+h1 small{display:block;font-size:13px;letter-spacing:.3em;color:#1F5FBF;font-weight:800}
+h1 .ht{display:block;font-family:'Times New Roman',Times,serif;font-weight:700;font-size:clamp(32px,8vw,48px)}
+h1 .b{display:block;font-size:clamp(20px,5vw,26px);color:var(--red);font-weight:800;margin-top:4px}
+.tag{text-align:center;font-style:italic;font-weight:800;border-top:1px solid var(--ink);border-bottom:3px double var(--ink);padding:6px 0}
+.tag .b{color:var(--blue)}.tag .r{color:var(--red)}
+.note0{font-size:13px;color:var(--muted);text-align:center;margin:-6px 0 0}
+.player{background:var(--tint);border:1px solid var(--red);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.prow{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.play{width:64px;height:64px;border-radius:50%;border:0;background:var(--red);cursor:pointer;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 6px 16px -6px rgba(211,47,47,.7)}
+.play svg{width:26px;height:26px}
+.pmeta{flex:1}.pmeta strong{display:block;font-size:16px}.pmeta span{font-size:13px;color:var(--muted)}
+.ctls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ctl{font:800 12px Montserrat,Arial;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);border-radius:22px;padding:10px 14px;min-height:44px;cursor:pointer}
+label{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}
+select{font:600 14px Montserrat,Arial;padding:8px;border:1px solid var(--rule);border-radius:8px;background:var(--card);color:var(--ink);max-width:230px}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #1F5FBF;outline-offset:2px}
+.bar{height:6px;background:#f3c4c6;border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--red);transition:width .3s}
+.small{font-size:13px;color:var(--muted);margin:0}
+.heads{border:2px solid var(--ink);border-radius:4px;padding:14px 16px;background:var(--card)}
+h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 8px;border-bottom:1px solid var(--rule);padding-bottom:6px}
+.heads ol{margin:0;padding-left:20px}.heads li{font-weight:600;margin:3px 0}
+.t p{margin:0;padding:10px 12px;border-left:3px solid transparent;transition:background .3s}
+.t p.on{background:var(--hl);border-left-color:var(--red)}
+.sec{display:block;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:3px}
+a.dn{color:var(--red);font-weight:800;text-decoration:none;margin-left:4px}
+.back{font-weight:800;color:var(--blue);text-decoration:none}
+.foot{border-top:3px double var(--ink);border-bottom:3px double var(--ink);padding:10px 0;font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:3px}
+.foot strong{color:var(--ink)}.foot strong span{color:var(--red)}
+@media (prefers-reduced-motion:reduce){.t p,.bar i{transition:none}}
+</style></head><body>
+<div class="wrap">
+  <div class="top"><span>Thursday, 26 November 2026</span><span class="live">● New Delhi Edition</span></div>
+  <h1><small>PRINGITAL EDITION</small><span class="ht">HINDUSTAN TIMES</span><span class="b">News Bulletin</span></h1>
+  <div class="tag"><span class="b">Credible like Print.</span> <span class="r">Fast like Digital.</span></div>
+  <p class="note0">Concept proposal · not an HT publication · demo stories from various sources</p>
+
+  <section class="player" aria-label="Audio bulletin">
+    <div class="prow">
+      <button class="play" id="play" type="button" aria-label="Play the bulletin"><svg id="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#fff"/></svg></button>
+      <div class="pmeta"><strong>Listen to today’s bulletin</strong><span id="status">About 4 minutes · opens and closes with the Pringital signature tune</span></div>
+    </div>
+    <div class="bar" aria-hidden="true"><i id="prog"></i></div>
+    <div class="ctls">
+      <button class="ctl" id="stop" type="button">Stop</button>
+      <button class="ctl" id="back" type="button">◂ Back</button>
+      <button class="ctl" id="next" type="button">Next ▸</button>
+      <label for="voice">Voice <select id="voice"></select></label>
+    </div>
+    <p class="small" id="vnote">Read in the “Ravi” voice where your device has it (Windows and Edge include Microsoft Ravi, Indian English); otherwise the nearest Indian English voice.</p>
+  </section>
+
+  <section class="heads"><h2>The headlines</h2><ol>
+    <li>India rejects US ‘excess capacity’ charge as tariff threat returns</li>
+    <li>77th Constitution Day turns into a BJP–Congress face-off</li>
+    <li>Supreme Court sets aside probe order against Rahul Gandhi</li>
+    <li>Nation remembers the victims of 26/11, eighteen years on</li></ol></section>
+
+  <section class="t" id="script" aria-label="Transcript"><h2>Transcript</h2>
+    <p>Namaskar. This is the Pringital Edition of Hindustan Times, a concept bulletin. Credible like print, fast like digital. Here is your four-minute news for Thursday, the twenty-sixth of November, twenty twenty-six.</p>
+    <p>First, the headlines. India pushes back against an American tariff threat. Constitution Day turns political. The Supreme Court gives Rahul Gandhi relief. And the nation remembers twenty-six eleven.</p>
+    <p><span class="sec">Trade</span>India has rejected the Trump administration’s charge that it runs structural excess manufacturing capacity. Washington has proposed tariffs of up to twenty-five per cent on Indian goods over what it calls harmful trade. The row puts trade back at the centre of India–US ties. <a class="dn" href="https://news24online.com/india/breaking-news-live-updates-november-26-pm-modi-cm-yogi-rahul-gandhi-up-polls-2027-congress-bjp-donald-trump-tarrif-elon-musk-nvidia-jensen-huag-alice-huang-china-us-iran-war-imd-weather-delhi-aqi-late/956960" target="_blank" rel="noopener" aria-label="Detailed news: tariff">↗</a></p>
+    <p><span class="sec">Nation</span>India marked its seventy-seventh Constitution Day with the BJP and the Congress trading charges over constitutional values and the independence of institutions. In Delhi, the Congress moved the venue of a march led by Mallikarjun Kharge after permission was refused. <a class="dn" href="https://english.dainikjagranmpcg.com/politics/political-news-today-november-26-constitution-day-and-rahul-gandhi/article-46701" target="_blank" rel="noopener" aria-label="Detailed news: Constitution Day">↗</a></p>
+    <p><span class="sec">Courts</span>The Supreme Court has set aside Allahabad High Court orders for C.B.I. and E.D. probes against Rahul Gandhi, and sent the case back to the High Court without ruling on its merits. <a class="dn" href="https://indianopinion.org/supreme-court-quashes-hc-order-for-cbi-ed-probe-against-rahul-gandhi/" target="_blank" rel="noopener" aria-label="Detailed news: Supreme Court">↗</a></p>
+    <p><span class="sec">Remembrance</span>Eighteen years after the Mumbai terror attacks, President Droupadi Murmu, Prime Minister Narendra Modi and senior ministers paid tribute to the victims and to the security personnel who gave their lives. <a class="dn" href="https://enewsinsight.com/tni-morning-news-headlines-november-26-2026/" target="_blank" rel="noopener" aria-label="Detailed news: 26/11">↗</a></p>
+    <p><span class="sec">Governance</span>The provident fund body E.P.F.O. plans U.P.I. and A.T.M. withdrawals by February twenty twenty-seven. In Assam, A.G.P. leader Jintu Choudhury has been convicted over the 2007 killing of a public works engineer. And four Army microlight aircraft have landed and taken off on the Amritsar–Jamnagar Economic Corridor in Gujarat. <a class="dn" href="https://indianopinion.org/today-in-india-26-november-2026" target="_blank" rel="noopener" aria-label="Detailed news: governance">↗</a></p>
+    <p><span class="sec">Business</span>Flipkart chief executive Kalyan Krishnamurthy will step down in December, with Balaji Thiagarajan leading on an interim basis. Air India has outlined how it will integrate Air India Express. <a class="dn" href="https://indianopinion.org/flipkart-ceo-kalyan-krishnamurthy-to-step-down-in-december/" target="_blank" rel="noopener" aria-label="Detailed news: Flipkart">↗</a></p>
+    <p><span class="sec">World</span>Pakistan’s first astronaut has reached orbit on China’s Shenzhou-24 mission. Asian stock markets fell in a tech-led sell-off over doubts about artificial intelligence. And rescuers in Indonesia are searching for dozens of people trapped in a flooded gold mine. <a class="dn" href="https://www.aljazeera.com/news/2026/11/25/pakistan-rejoices-as-countrys-first-astronaut-enters-orbit" target="_blank" rel="noopener" aria-label="Detailed news: world">↗</a></p>
+    <p><span class="sec">Sport</span>New Delhi will host the Thomas and Uber Cup Finals in twenty twenty-eight, India’s second time as host. Rishabh Pant has become the first Indian wicketkeeper with Test centuries in all four SENA countries. <a class="dn" href="https://indianopinion.org/india-to-host-2028-thomas-and-uber-cup-finals-in-new-delhi/" target="_blank" rel="noopener" aria-label="Detailed news: sport">↗</a></p>
+    <p><span class="sec">Useful today</span>S.S.C. C.H.S.L. Tier-One admit cards come out two to three days before each candidate’s exam, which begins on the third of December. <a class="dn" href="https://indianopinion.org/ssc-chsl-tier-1-admit-cards-due-2-to-3-days-before-dec-3-exam/" target="_blank" rel="noopener" aria-label="Detailed news: SSC">↗</a></p>
+    <p>That was your Pringital bulletin. For the full story on any of these, tap the arrow on your Pringital page. Read it on your phone, share it on WhatsApp, and save the paper. Thank you for listening. Namaskar.</p>
+  </section>
+
+  <a class="back" href="index.html" target="_top">← Back to today’s front page</a>
+  <div class="foot"><strong>A Journalism Initiative by <span>Sudhanshu Srivastava</span></strong><span>Pringital News · pringital.com · concept mock-up, not for publication</span></div>
+</div>
+<script>
+{
+  const paras=[...document.querySelectorAll('#script p')];
+  const synth=window.speechSynthesis;
+  const btn=document.getElementById('play'),ico=document.getElementById('ico'),st=document.getElementById('status'),prog=document.getElementById('prog'),sel=document.getElementById('voice');
+  const PLAY='<path d="M7 4l13 8-13 8z" fill="#fff"/>',PAUSE='<path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="#fff"/>';
+  let idx=0,playing=false,paused=false,voices=[],ctx=null;
+  // Pringital signature tune: an original five-note rising chime, made in the browser.
+  function tune(done){
+    try{
+      ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();
+      const notes=[523.25,659.25,783.99,659.25,1046.5],t0=ctx.currentTime+0.05;
+      notes.forEach((f,i)=>{const o=ctx.createOscillator(),g=ctx.createGain(),t=t0+i*0.22;
+        o.type=i===4?'triangle':'sine';o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(0.22,t+0.03);g.gain.exponentialRampToValueAtTime(0.001,t+(i===4?1.1:0.4));
+        o.connect(g).connect(ctx.destination);o.start(t);o.stop(t+1.2)});
+      setTimeout(done,2000);
+    }catch(e){done()}
+  }
+  if(!synth){st.textContent='This browser cannot read aloud. Please read the transcript below.';btn.disabled=true}
+  function textOf(p){const c=p.cloneNode(true);c.querySelectorAll('.dn,.sec').forEach(e=>e.remove());return c.textContent.trim()}
+  function loadVoices(){
+    if(!synth)return;
+    voices=synth.getVoices().filter(v=>/^en/i.test(v.lang));
+    voices.sort((a,b)=>((/ravi/i.test(b.name)?2:0)+(/IN/.test(b.lang)?1:0))-((/ravi/i.test(a.name)?2:0)+(/IN/.test(a.lang)?1:0)));
+    sel.innerHTML=voices.length?voices.map((v,i)=>'<option value="'+i+'"></option>').join(''):'<option value="">Default</option>';
+    [...sel.options].forEach((o,i)=>{if(voices[i])o.textContent=voices[i].name+' ('+voices[i].lang+')'});
+    const hasRavi=voices.some(v=>/ravi/i.test(v.name));
+    document.getElementById('vnote').textContent=hasRavi?'Reading in the Ravi voice (Indian English).':'The Ravi voice is not on this device, so the nearest Indian English voice is used. On Windows or in Microsoft Edge, Ravi is available.';
+  }
+  loadVoices(); if(synth&&synth.onvoiceschanged!==undefined) synth.onvoiceschanged=loadVoices;
+  function mark(){paras.forEach((p,i)=>p.classList.toggle('on',i===idx&&playing));prog.style.width=(playing?idx/paras.length*100:0)+'%'}
+  function speak(){
+    if(idx>=paras.length){st.textContent='Signature tune';tune(finish);return}
+    const u=new SpeechSynthesisUtterance(textOf(paras[idx]));const v=voices[+sel.value];
+    if(v){u.voice=v;u.lang=v.lang}else{u.lang='en-IN'}
+    u.rate=0.98;u.onend=()=>{if(!playing||paused)return;idx++;speak()};
+    mark();try{paras[idx].scrollIntoView({block:'nearest',behavior:'smooth'})}catch(e){}
+    st.textContent='Playing · part '+(idx+1)+' of '+paras.length;synth.speak(u);
+  }
+  function finish(){playing=false;paused=false;idx=0;ico.innerHTML=PLAY;btn.setAttribute('aria-label','Play the bulletin');st.textContent='Finished · tap play to hear it again';mark()}
+  btn.addEventListener('click',()=>{
+    if(!synth)return;
+    if(!playing){playing=true;paused=false;ico.innerHTML=PAUSE;btn.setAttribute('aria-label','Pause');synth.cancel();st.textContent='Signature tune';tune(speak);return}
+    if(!paused){synth.pause();paused=true;ico.innerHTML=PLAY;st.textContent='Paused'}
+    else{synth.resume();paused=false;ico.innerHTML=PAUSE;st.textContent='Playing · part '+(idx+1)+' of '+paras.length}
+  });
+  function jump(d){if(!playing)return;idx=Math.max(0,Math.min(paras.length-1,idx+d));paused=false;ico.innerHTML=PAUSE;synth.cancel();setTimeout(speak,60)}
+  document.getElementById('next').addEventListener('click',()=>jump(1));
+  document.getElementById('back').addEventListener('click',()=>jump(-1));
+  document.getElementById('stop').addEventListener('click',()=>{if(synth)synth.cancel();finish();st.textContent='Stopped · tap play to start again'});
+  sel.addEventListener('change',()=>{if(playing&&!paused){synth.cancel();setTimeout(speak,60)}});
+}
+</script>
+</body></html>
