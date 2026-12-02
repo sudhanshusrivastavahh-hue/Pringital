@@ -1,0 +1,533 @@
+{
+ "layout": "classic",
+ "date": "2026-12-02",
+ "dateline": "Wednesday, 2 December 2026",
+ "archive_h": "Women’s Quota Bills Reach Rajya Sabha",
+ "archive_also": "Warren Buffett dies at 96; Navy sends 20 warships to the Arabian Sea; Hornbill Festival brings stargazing to Kisama.",
+ "weather": [
+  [
+   "World",
+   "https://www.timeanddate.com/weather/"
+  ],
+  [
+   "Delhi",
+   "https://mausam.imd.gov.in/"
+  ],
+  [
+   "London",
+   "https://www.metoffice.gov.uk/"
+  ],
+  [
+   "New York",
+   "https://www.weather.gov/okx/"
+  ],
+  [
+   "Tokyo",
+   "https://www.jma.go.jp/jma/indexe.html"
+  ],
+  [
+   "Dubai",
+   "https://www.ncm.gov.ae/"
+  ],
+  [
+   "Sydney",
+   "http://www.bom.gov.au/nsw/forecasts/sydney.shtml"
+  ]
+ ],
+ "left": [
+  {
+   "name": "NATION",
+   "items": [
+    [
+     "Parliament",
+     "Kharge, Shah clash over all-party meet",
+     "https://www.dtnext.in/videos/dt-next-news-recap-what-are-the-top-headlines-of-today-december-2-2026"
+    ],
+    [
+     "Vote row",
+     "Sule denies Rahul’s ‘threat’ claim",
+     "https://indianopinion.org/supriya-sule-denies-rahul-gandhis-claim-she-was-threatened/"
+    ],
+    [
+     "Vote row",
+     "Shah denies stopping Congress MP’s flight",
+     "https://indianopinion.org/opposition-alleges-nagpur-flight-delay-amit-shah-denies-stopping-mp/"
+    ],
+    [
+     "Tamil Nadu",
+     "Stalin: bill protects TN for 25 years",
+     "https://www.dtnext.in/videos/dt-next-news-recap-what-are-the-top-headlines-of-today-december-2-2026"
+    ],
+    [
+     "Tripura",
+     "BJP wins 302 of 311 civic wards",
+     "https://www.dtnext.in/videos/dt-next-news-recap-what-are-the-top-headlines-of-today-december-2-2026"
+    ],
+    [
+     "Karnataka",
+     "Kannada flag rises at Belagavi session",
+     "https://indianopinion.org/karnataka-hoists-state-flag-at-suvarna-vidhana-soudha"
+    ],
+    [
+     "Courts",
+     "Zakir Naik declared fugitive offender",
+     "https://indianopinion.org/mumbai-court-declares-zakir-naik-fugitive-economic-offender/"
+    ],
+    [
+     "Kerala",
+     "40 children ill after school-fund biryani",
+     "https://www.dtnext.in/videos/dt-next-news-recap-what-are-the-top-headlines-of-today-december-2-2026"
+    ],
+    [
+     "Wayanad",
+     "Principal suspended over tour row",
+     "https://indianopinion.org/wayanad-principal-suspended-two-teachers-transferred-over-liquor-row"
+    ],
+    [
+     "Defence",
+     "Navy eyes 230 warships, 500 aircraft",
+     "https://indianopinion.org/navy-deploys-20-warships-in-arabian-sea-amid-west-asia-conflict"
+    ],
+    [
+     "Racing",
+     "Atiqa Mir first Asian to win FIA girls’ title",
+     "https://www.dtnext.in/videos/dt-next-news-recap-what-are-the-top-headlines-of-today-december-2-2026"
+    ]
+   ]
+  },
+  {
+   "name": "BUSINESS",
+   "items": [
+    [
+     "Markets",
+     "Sensex sinks 852 pts to 83,630.69",
+     "https://indianopinion.org/sensex-loses-852-points-as-it-banking-stocks-face-selling"
+    ],
+    [
+     "Oil",
+     "Brent at $96.32; RBI decides Friday",
+     "https://indianopinion.org/sensex-loses-852-points-as-it-banking-stocks-face-selling"
+    ],
+    [
+     "Air India",
+     "Singapore Airlines clears up to ₹8,700 cr",
+     "https://indianopinion.org/singapore-airlines-approves-up-to-rs-8700-crore-for-air-india"
+    ],
+    [
+     "Banks",
+     "Unions call strike for Thursday",
+     "https://hellobanker.in/?p=94384"
+    ],
+    [
+     "Forex",
+     "Reserves up $46.7 bn in six months",
+     "https://indianopinion.org/indias-forex-reserves-rose-us66-8-billion-in-april-september/"
+    ],
+    [
+     "Cards",
+     "Credit card spend hits ₹2.45 lakh cr",
+     "https://indianopinion.org/credit-card-spending-rises-14-4-to-rs2-45-lakh-crore-in-october/"
+    ],
+    [
+     "Kindle",
+     "India eBook sales move to Amazon.com",
+     "https://indianopinion.org/amazon-to-close-india-kindle-store-from-27-february/"
+    ],
+    [
+     "Tech",
+     "Google plans AI hardware unit in Vizag",
+     "https://indianopinion.org/google-plans-ai-hardware-unit-and-logistics-hub-in-visakhapatnam/"
+    ]
+   ]
+  },
+  {
+   "name": "MORE INDIA",
+   "items": [
+    [
+     "Rajasthan",
+     "23.47 lakh sit CET till Thursday",
+     "https://indianopinion.org/rajasthan-cet-senior-secondary-exam-begins-across-1425-centres/"
+    ],
+    [
+     "Meghalaya",
+     "Draft rolls list 21.93 lakh voters",
+     "https://indianopinion.org/meghalaya-draft-voter-rolls-to-be-published-on-1-december/"
+    ],
+    [
+     "Students",
+     "IndiaAI fellowship closes 15 Dec",
+     "https://indianopinion.org/indiaai-fellowship-application-deadline-extended-to-december-15/"
+    ],
+    [
+     "Bihar",
+     "Makhana scheme now needs Aadhaar",
+     "https://indianopinion.org/aadhaar-mandatory-for-beneficiaries-of-centres-makhana-scheme/"
+    ],
+    [
+     "Punjab",
+     "Dense fog; rain likely 3–4 Dec",
+     "https://indianopinion.org/dense-fog-warning-issued-for-punjab-as-rain-may-arrive-on-3-and-4-december"
+    ],
+    [
+     "Himachal",
+     "Yellow alert for dense fog",
+     "https://indianopinion.org/dense-fog-alert-issued-for-north-india-on-2-december"
+    ],
+    [
+     "Andhra",
+     "Stone fest in Vizag from 10 Dec",
+     "https://indianopinion.org/international-stone-fest-to-run-in-visakhapatnam-from-december-10/"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  {
+   "name": "WORLD",
+   "items": [
+    [
+     "NATO",
+     "Rubio warns of war spillover",
+     "https://www.aljazeera.com/news/"
+    ],
+    [
+     "Kyiv",
+     "UK envoy’s residence damaged",
+     "https://www.10things.news/p/10-things-global-news-2nd-december-de3"
+    ],
+    [
+     "Lebanon",
+     "UN cites possible war crimes",
+     "https://currentph.com/2026/12/02/world-today-news-roundup-2-december-2026/"
+    ],
+    [
+     "West Bank",
+     "Settlers attack churches, monastery",
+     "https://currentph.com/2026/12/02/world-today-news-roundup-2-december-2026/"
+    ],
+    [
+     "Israel",
+     "Eisenkot gains on Netanyahu",
+     "https://www.10things.news/p/10-things-global-news-2nd-december-de3"
+    ],
+    [
+     "Myanmar",
+     "UN alarm at airstrike deaths",
+     "https://currentph.com/2026/12/02/world-today-news-roundup-2-december-2026/"
+    ],
+    [
+     "DR Congo",
+     "Ebola deaths pass 6,000",
+     "https://currentph.com/2026/12/02/world-today-news-roundup-2-december-2026/"
+    ],
+    [
+     "Sudan",
+     "UAE quits Quad; US urges truce",
+     "https://www.aljazeera.com/news/"
+    ],
+    [
+     "China",
+     "Air patrols over East China Sea",
+     "https://sg.news.yahoo.com/latest-news-bulletin-december-2nd-110015067.html"
+    ],
+    [
+     "UN",
+     "Race for next chief deadlocked",
+     "https://www.10things.news/p/10-things-global-news-2nd-december-de3"
+    ],
+    [
+     "Iran",
+     "US says oil trade halted",
+     "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+    ],
+    [
+     "Mexico",
+     "Twin blasts amid cartel violence",
+     "https://currentph.com/2026/12/02/world-today-news-roundup-2-december-2026/"
+    ]
+   ]
+  },
+  {
+   "name": "SCREEN & MUSIC",
+   "items": [
+    [
+     "Ramayana",
+     "Crosses ₹1,000 crore in India",
+     "https://indianopinion.org/ramayana-crosses-rs-1000-crore-in-india/"
+    ],
+    [
+     "Arijit Singh",
+     "Tops Amazon Music India charts",
+     "https://indianopinion.org/arijit-singh-tops-amazon-music-india-streaming-charts/"
+    ],
+    [
+     "Eetha",
+     "Gets UA 16+ ahead of Friday release",
+     "https://indianopinion.org/eetha-faces-legal-notice-ahead-of-december-4-release/"
+    ],
+    [
+     "Hornbill",
+     "Music festival runs alongside",
+     "https://gstimes.in/27th-hornbill-festival"
+    ],
+    [
+     "Nagaland",
+     "Naga coffee launched at festival",
+     "https://indianopinion.org/nagaland-coffee-launch-at-hornbill-festival-reported-on-different-dates/"
+    ],
+    [
+     "Coffee",
+     "Starbucks Bearista cup is back",
+     "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-2nd-110015177.html"
+    ]
+   ]
+  },
+  {
+   "name": "SPORT",
+   "items": [
+    [
+     "Christchurch",
+     "Rain ends India–NZ series 0-0",
+     "https://www.aljazeera.com/sports/2026/12/1/new-zealand-india-series-drawn-as-rain-washes-out-second-test"
+    ],
+    [
+     "Chase",
+     "Rahul, Padikkal fifties in vain",
+     "https://www.uniindia.com/sports/sports-cricket-india-nz-test-series-rahul/262999"
+    ],
+    [
+     "WTC",
+     "India stay fourth on 48.72%",
+     "https://khelnow.com/cricket/what-next-indian-test-team-202612"
+    ],
+    [
+     "Gambhir",
+     "Coach criticised after draw",
+     "https://indianopinion.org/gambhir-faces-criticism-after-indias-new-zealand-test-draw/"
+    ],
+    [
+     "SA20",
+     "Smith opens door to Dhoni",
+     "https://indianopinion.org/graeme-smith-opens-sa20-door-to-ms-dhoni-after-ipl-retirement/"
+    ],
+    [
+     "SMAT",
+     "Prasad’s 52* ends Mumbai’s run",
+     "https://indianopinion.org/prasads-unbeaten-52-ends-mumbais-run-in-syed-mushtaq-ali-trophy/"
+    ],
+    [
+     "Badminton",
+     "Ponnappa, Sathish in Guwahati main draw",
+     "https://indianopinion.org/ashwini-ponnappa-and-sathish-kumar-qualify-at-guwahati-masters/"
+    ]
+   ]
+  }
+ ],
+ "single": {
+  "k": "Defence · Arabian Sea",
+  "h": "20 Warships Guard India’s Sea Lanes",
+  "art": "svg:navy",
+  "copy": "<span class=\"dl\">NEW DELHI:</span> The Navy has deployed 20 warships in the western Arabian Sea under Operation Urja Suraksha to protect Indian trade during the West Asia conflict, Admiral Krishna Swaminathan said. A day earlier, a drone hit a tanker carrying 10 Indians near Hormuz; all are safe.",
+  "url": "https://indianopinion.org/navy-deploys-20-warships-in-arabian-sea-amid-west-asia-conflict"
+ },
+ "lead": {
+  "k": "Lead · Parliament",
+  "h": "Women’s Quota Bills Reach Rajya Sabha",
+  "art": "svg:delim",
+  "copy": "<span class=\"dl\">NEW DELHI:</span> A day after the Lok Sabha passed three linked Bills by 363 votes to 166, the Rajya Sabha took them up on Wednesday. The package would let the Lok Sabha grow to as many as 850 seats and state Assemblies to 650, redraw constituencies on the 2011 Census, freeze each state’s share of Lok Sabha seats until 2051, and reserve a third of seats for women, with the quota aimed at the 2029 election. The government needs extra support in the Upper House. The debate turned sharp as Leader of the Opposition Mallikarjun Kharge said no all-party meeting had been called; Home Minister Amit Shah replied that the Congress had not come forward to talk.",
+  "url": "https://www.outlookindia.com/national/delimitation-bill-passed-latest-update-50-percent-lok-sabha-seat-increase-womens-reservation-2026",
+  "latest": [
+   [
+    "What the three Bills change",
+    "PRS tracks the Delimitation (Second) Bill, passed on 1 December.",
+    "https://prsindia.org/billtrack/the-delimitation-second-bill-2026"
+   ],
+   [
+    "Five Opposition MPs cross-voted",
+    "The Lok Sabha vote: 363 for, 166 against, one abstention.",
+    "https://newsable.asianetnews.com/india/lok-sabha-passes-delimitation-bill-2026-amid-opposition-cross-voting-articleshow-16zuxgu"
+   ],
+   [
+    "Police guard Opposition MPs’ homes",
+    "Security tightened after Youth Congress protests in Delhi.",
+    "https://indianopinion.org/delhi-police-tightens-security-at-homes-of-opposition-mps"
+   ]
+  ]
+ },
+ "second": {
+  "k": "Second Lead · Delhi–NCR",
+  "h": "Smog Lingers: 19 Stations ‘Very Poor’",
+  "art": "aqi:281:288:Wed 9 am:Tuesday",
+  "copy": "<span class=\"dl\">NEW DELHI:</span> Delhi’s average AQI eased to 281 on Wednesday from 288 a day earlier, but readings at several stations stayed above 300. Sirifort recorded 383 and DTU 375, while Uttam Nagar and Vivek Vihar were at 298. The city is forecast to see mist and shallow fog, with nights at 9°C to 11°C and days at 22°C to 24°C.",
+  "url": "https://openthemagazine.com/india/delhi-wakes-up-to-smog-as-19-monitoring-stations-record-very-poor-air",
+  "more": [
+   [
+    "SC: make Delhi safest for women",
+    "Bench hears suo motu case; 13 sexual assault cases recorded in November.",
+    "https://indianopinion.org/supreme-court-seeks-delhi-plan-to-improve-womens-safety"
+   ],
+   [
+    "‘Gaddar’ graffiti at Kanimozhi’s home",
+    "Youth Congress workers protest DMK’s vote for the Bills.",
+    "https://www.dtnext.in/videos/dt-next-news-recap-what-are-the-top-headlines-of-today-december-2-2026"
+   ]
+  ],
+  "pointers": [
+   [
+    "Faridabad AQI 161, the region’s cleanest",
+    "https://news24online.com/india/delhi-aqi-today-city-wakes-up-under-thick-smog-as-air-quality-remains-poor-check-area-wise-aqi-and-imd-forecast/958747"
+   ],
+   [
+    "Mist and shallow fog through the morning",
+    "https://indianopinion.org/dense-fog-alert-issued-for-north-india-on-2-december"
+   ],
+   [
+    "Security up at Opposition MPs’ homes",
+    "https://indianopinion.org/delhi-police-tightens-security-at-homes-of-opposition-mps"
+   ],
+   [
+    "Station-wise AQI: Sirifort 383, DTU 375",
+    "https://news24online.com/india/delhi-aqi-today-city-wakes-up-under-thick-smog-as-air-quality-remains-poor-check-area-wise-aqi-and-imd-forecast/958747"
+   ]
+  ]
+ },
+ "band": [
+  {
+   "sec": "Weather",
+   "items": [
+    [
+     "Delhi: 9–11°C nights",
+     "Mist and shallow fog, days 22–24°C.",
+     "https://indianopinion.org/dense-fog-alert-issued-for-north-india-on-2-december"
+    ],
+    [
+     "Punjab fog, rain 3–4 Dec",
+     "Dense to very dense fog in places.",
+     "https://indianopinion.org/dense-fog-warning-issued-for-punjab-as-rain-may-arrive-on-3-and-4-december"
+    ],
+    [
+     "Himachal on yellow alert",
+     "Low visibility mornings and evenings.",
+     "https://indianopinion.org/dense-fog-alert-issued-for-north-india-on-2-december"
+    ],
+    [
+     "Gaza tents flooded",
+     "Heavy rain swamps thousands of shelters.",
+     "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-2nd-110015177.html"
+    ]
+   ]
+  },
+  {
+   "sec": "Money",
+   "items": [
+    [
+     "RBI policy on Friday",
+     "Markets fear a rate rise.",
+     "https://indianopinion.org/sensex-loses-852-points-as-it-banking-stocks-face-selling"
+    ],
+    [
+     "Bank strike Thursday",
+     "Unions back IDBI Bank staff.",
+     "https://hellobanker.in/?p=94384"
+    ],
+    [
+     "SEBI widens cyber rules",
+     "Applies to MII subsidiaries from April.",
+     "https://indianopinion.org/sebi-extends-technology-rules-to-mii-subsidiaries/"
+    ],
+    [
+     "Nokia wins Neysa AI deal",
+     "Networking for AI cloud in India.",
+     "https://indianopinion.org/nokia-wins-neysa-contract-for-ai-networking-in-india/"
+    ]
+   ]
+  },
+  {
+   "sec": "Health",
+   "items": [
+    [
+     "Strides against HIV",
+     "Progress, but gaps remain.",
+     "https://www.nextias.com/ca/headlines-of-the-day/02-12-2026/90015"
+    ],
+    [
+     "Ebola toll passes 6,000",
+     "A vaccine candidate is in trials.",
+     "https://currentph.com/2026/12/02/world-today-news-roundup-2-december-2026/"
+    ],
+    [
+     "Kerala food poisoning",
+     "About 40 children fell ill.",
+     "https://www.dtnext.in/videos/dt-next-news-recap-what-are-the-top-headlines-of-today-december-2-2026"
+    ],
+    [
+     "Delhi: very poor pockets",
+     "19 stations above 300.",
+     "https://openthemagazine.com/india/delhi-wakes-up-to-smog-as-19-monitoring-stations-record-very-poor-air"
+    ]
+   ]
+  },
+  {
+   "sec": "Deadlines",
+   "items": [
+    [
+     "IndiaAI fellowship",
+     "Apply by 15 December.",
+     "https://indianopinion.org/indiaai-fellowship-application-deadline-extended-to-december-15/"
+    ],
+    [
+     "Meghalaya rolls",
+     "Claims until 31 December.",
+     "https://indianopinion.org/meghalaya-draft-voter-rolls-to-be-published-on-1-december/"
+    ],
+    [
+     "Kindle India",
+     "Store sales end 27 Feb 2027.",
+     "https://indianopinion.org/amazon-to-close-india-kindle-store-from-27-february/"
+    ],
+    [
+     "Hornbill Festival",
+     "Runs until 10 December.",
+     "https://www.drishtiias.com/state-pcs-current-affairs/president-droupadi-murmu-inaugurates-27th-hornbill-festival-2026"
+    ]
+   ]
+  }
+ ],
+ "duo": [
+  [
+   "Drone hits tanker near Hormuz",
+   "All 10 Indian seafarers on MT Leader are safe, the Shipping Minister said.",
+   "https://indianopinion.org/drone-attack-targets-tanker-carrying-10-indians-near-hormuz/"
+  ],
+  [
+   "Kim Jong Un’s first state visit to China",
+   "Xi Jinping pledged deeper economic and strategic ties.",
+   "https://currentph.com/2026/12/02/world-today-news-roundup-2-december-2026/"
+  ],
+  [
+   "Russian strike on Kharkiv kills six",
+   "Twelve were wounded at a bus station.",
+   "https://www.aljazeera.com/news/"
+  ],
+  [
+   "Floods swamp Gaza’s tents",
+   "Rain hit thousands of tents and hospital wards.",
+   "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-2nd-110015177.html"
+  ]
+ ],
+ "feature": {
+  "k": "Feature · 1930–2026",
+  "h": "Warren Buffett, the Oracle of Omaha, Dies at 96",
+  "art": "svg:buffett",
+  "copy": "<span class=\"dl\">OMAHA:</span> Warren Buffett, widely seen as the greatest stock-market investor of his time, died peacefully on Tuesday at 96, Berkshire Hathaway said. He led Berkshire from 1970 until stepping down in September, turning a failing textile company into a $1.1 trillion conglomerate. For all his wealth, he lived for decades in the Omaha house he bought for $31,500 in 1957, and urged the super-rich to give more to society through charity and taxes. His son Howard, Berkshire’s chairman, said the family had lost a man whose “guidance, humor, and steady presence” shaped their lives. Berkshire will honour him at its next annual meeting.",
+  "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"
+ },
+ "human_zone": "Lighter side",
+ "human": {
+  "k": "Lighter Side · Nagaland",
+  "h": "Drums, Hornbills and Now Stargazing at Kisama",
+  "art": "svg:hornbill",
+  "copy": "<span class=\"dl\">KOHIMA:</span> The hills outside Kohima are humming again. President Droupadi Murmu opened the 27th Hornbill Festival at the Naga Heritage Village, Kisama, calling it the “Festival of Festivals”. It runs until 10 December and brings together the tribes of Nagaland. This year visitors can also gaze at the stars from a new astro-tourism site and sip freshly launched Naga coffee.",
+  "url": "https://theindiantribal.com/2026/12/02/hornbill-festival-2026-stargazing-naga-coffee-new-attractions-as-president-murmu-inaugurates-27th-edition/"
+ }
+}

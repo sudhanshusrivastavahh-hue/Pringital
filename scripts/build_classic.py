@@ -225,6 +225,52 @@ html[data-mode="paper"] .pmast{border-radius:6px;margin-bottom:0}
 """
 
 
+# ------------------------------------------------------------------ world weather badge
+def weatherbox(W, sfx="p"):
+    if not W:
+        return ""
+    globe = (f'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#1B3A7A"/>'
+             '<circle cx="32" cy="32" r="22" fill="#4F7BC4"/>'
+             '<path d="M18 22c5-2 8 1 11-1s4-5 9-4 6 5 4 8-6 2-7 6 3 6 0 9-8 1-10-3-2-6-6-7-4-6-1-8z" fill="#7BC47F"/>'
+             '<path d="M40 40c3-1 6 1 6 4s-4 4-6 2-2-5 0-6z" fill="#7BC47F"/>'
+             '<ellipse cx="32" cy="32" rx="22" ry="9" fill="none" stroke="#BFD2F0" stroke-width="1.2" opacity=".7"/>'
+             '<line x1="32" y1="10" x2="32" y2="54" stroke="#BFD2F0" stroke-width="1.2" opacity=".7"/>'
+             '<circle cx="47" cy="17" r="8" fill="#F3C969"/><g stroke="#F3C969" stroke-width="2" stroke-linecap="round">'
+             '<line x1="47" y1="4" x2="47" y2="7"/><line x1="58" y1="10" x2="56" y2="12"/><line x1="60" y1="21" x2="57" y2="20"/></g>'
+             '<path d="M10 46a7 7 0 0 1 9-7 9 9 0 0 1 17 3 6 6 0 0 1 0 12H14a6 6 0 0 1-4-8z" fill="#fff"/>'
+             '<g stroke="#D2232A" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="57" x2="16" y2="61"/><line x1="25" y1="57" x2="23" y2="61"/><line x1="32" y1="57" x2="30" y2="61"/></g></svg>')
+    main = W[0]
+    cities = "".join(f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(c)}</a>' for c, u in W[1:])
+    return (f'<div class="wx wx-{sfx}"><a class="wxlogo" href="{esc(main[1])}" target="_blank" rel="noopener" '
+            f'title="World weather" aria-label="World weather">{globe}</a>'
+            f'<div class="wxt"><b>WORLD WEATHER</b><span>{cities}</span></div></div>')
+
+WX_CSS = """
+.wx{display:flex;align-items:center;gap:8px;padding:6px 6px 7px;margin-bottom:6px;border-radius:10px;background:var(--hl);border:1px solid var(--rule)}
+.wxlogo{flex:0 0 46px;width:46px;height:46px;border-radius:50%;display:block;box-shadow:0 2px 6px rgba(14,35,80,.25)}
+.wxlogo svg{width:100%;height:100%;display:block}
+.wxt{min-width:0;display:flex;flex-direction:column;gap:2px}
+.wxt b{font:800 8.5px/1 Montserrat,Inter,Arial,sans-serif;letter-spacing:.12em;color:var(--warm)}
+.wxt span{display:flex;flex-wrap:wrap;gap:1px 7px}
+.wxt a{font:700 10.5px/1.35 Inter,Arial,sans-serif;color:var(--accent);text-decoration:none;border-bottom:1px dotted currentColor}
+.wxt a:hover{color:var(--warm)}
+.wx-w{margin:10px 0 4px}
+.wx-w .wxlogo{flex-basis:54px;width:54px;height:54px}
+.wx-w .wxt a{font-size:13px}
+/* two-column feature in place of the band */
+html[data-mode="paper"] .featband{display:block}
+.feat .kick{display:inline-block}
+.feat h2{font:800 21px/1.12 Montserrat,Inter,Arial,sans-serif;margin:2px 0 6px;letter-spacing:-.01em}
+.feat h2 a{color:inherit;text-decoration:none}
+.feat .fbody{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:12px;align-items:start}
+.feat .ffig{margin:0}
+.feat .ffig svg{width:100%;height:auto;display:block;border-radius:8px}
+.feat .copy{margin:0}
+html[data-mode="paper"] .band.featband .feat p.copy{font-size:11.6px;line-height:1.36;color:var(--ink);text-align:left;margin:0}
+html[data-mode="paper"] .band.featband .feat .ffig figcaption{font-size:7px;color:var(--ink-3);margin-top:2px}
+"""
+
+
 # ------------------------------------------------------------------ paper page
 def side(blocks):
     out = []
@@ -245,8 +291,16 @@ def paper_main(E):
         f'<li><h3>{a(u, esc(h))}{arrow(u)}</h3><p>{esc(t)}</p></li>' for h, t, u in b["items"]) + '</ul></section>' for b in E["band"])
     duo = "".join(f'<article><h3>{a(u, esc(h))}{arrow(u)}</h3><p>{esc(t)}</p></article>' for h, t, u in E["duo"])
     H = E["human"]
+    F = E.get("feature")
+    if F:
+        band = (f'<article class="feat"><span class="kick">{F["k"]}</span><h2>{a(F["url"], esc(F["h"]))}</h2>'
+                f'<div class="fbody"><figure class="ffig ill">{art(F["art"])}<figcaption>Illustration: Pringital News</figcaption></figure>'
+                f'<p class="copy">{F["copy"]} {arrow(F["url"])}</p></div></article>')
+        bandcls = "band featband"
+    else:
+        bandcls = "band"
     return f'''<main class="main">
-    <aside class="side l">{side(E["left"])}</aside>
+    <aside class="side l">{weatherbox(E.get("weather"))}{side(E["left"])}</aside>
     <section class="center">
       <div class="topblock">
         <article class="single"><span class="kick">{S["k"]}</span><h2>{a(S["url"], esc(S["h"]))}</h2>
@@ -264,7 +318,7 @@ def paper_main(E):
           <p class="copy">{D["copy"]} {arrow(D["url"])}</p><ul class="more">{more}</ul></div>
         <div class="pointers"><div class="ph">ALSO IN DELHI–NCR</div><ul>{ptr}</ul></div>
       </article>
-      <div class="band">{band}</div>
+      <div class="{bandcls}">{band}</div>
       <div class="duo">{duo}
         <article class="wide human"><span class="kick">{H["k"]}</span><h3>{a(H["url"], esc(H["h"]))}{arrow(H["url"])}</h3>
           <div class="hbody"><figure class="hfig ill">{art(H["art"])}</figure><p class="copy">{H["copy"]} {arrow(H["url"])}</p></div></article>
@@ -291,6 +345,7 @@ def web(E, dateline):
     d = datetime.date.fromisoformat(E["date"])
     return f'''<div class="w">
 {masthead(d, "w")}
+{weatherbox(E.get("weather"), "w")}
 <section class="wtop">
 {card(L, "wlead")}
 <section class="wsec wlatest"><h3 class="wsh"><span>Latest</span></h3><ul class="wlist">{"".join(wl2(h, t, u) for h, t, u in L["latest"])}</ul></section>
@@ -300,7 +355,8 @@ def web(E, dateline):
 <div class="wbriefs">{"".join(secs)}</div>
 <div class="wbreak" role="presentation"></div><h2 class="wzone"><span>In depth</span></h2>
 <div class="wdepth">{depth}</div>
-<div class="wbreak" role="presentation"></div><h2 class="wzone"><span>Human story</span></h2>
+{(chr(10)+'<div class="wbreak" role="presentation"></div><h2 class="wzone"><span>Feature</span></h2>'+chr(10)+card(E["feature"], "wcard wfeat")) if E.get("feature") else ""}
+<div class="wbreak" role="presentation"></div><h2 class="wzone"><span>{esc(E.get("human_zone","Human story"))}</span></h2>
 {card(H, "wcard whuman")}
 <footer class="imprint"><span class="who">A Journalism Initiative by <span>Sudhanshu Srivastava</span> / 8383823531</span><span>Pringital News · pringital.com</span></footer>
 </div>'''
@@ -344,7 +400,7 @@ def build(E, tpl, tdate):
     head = tpl[:i_body].replace("</style>", A4_CSS + "</style>", 1) if "</style>" in tpl[:i_body] else tpl[:i_body]
     # last </style> in head gets the A4 rules
     j = tpl[:i_body].rfind("</style>")
-    head = tpl[:j] + A4_CSS + MAST_CSS + tpl[j:i_body]
+    head = tpl[:j] + A4_CSS + MAST_CSS + WX_CSS + tpl[j:i_body]
     head = head.replace("0,600;0,700;1,400;1,600", "0,600;0,700;0,800;0,900;1,400;1,600")
     i_main = tpl.index('<main class="main">')
     top = tpl[i_body:i_main]

@@ -1,0 +1,38 @@
+<svg viewBox="0 0 300 200" role="img" aria-label="Illustration: a smiling Warren Buffett in his trademark glasses and suit, holding a can of cola, beside a colourful timeline of his life from Omaha in 1930 to 2026">
+<rect width="300" height="200" fill="#FFF6E5"/>
+<circle cx="78" cy="88" r="70" fill="#F3C969"/>
+<circle cx="78" cy="88" r="52" fill="#FFE29A"/>
+<!-- body -->
+<path d="M18 200 C20 150 44 136 78 136 C112 136 136 150 138 200Z" fill="#1B3A7A"/>
+<path d="M64 136 L78 166 L92 136Z" fill="#fff"/><path d="M75 140 L81 140 L84 176 L78 184 L72 176Z" fill="#D2232A"/>
+<!-- neck/face -->
+<rect x="68" y="118" width="20" height="20" rx="6" fill="#F0C2A0"/>
+<ellipse cx="78" cy="92" rx="30" ry="34" fill="#F6CDAE"/>
+<ellipse cx="47" cy="94" rx="6" ry="9" fill="#F0C2A0"/><ellipse cx="109" cy="94" rx="6" ry="9" fill="#F0C2A0"/>
+<!-- hair -->
+<path d="M49 80 C46 56 62 50 78 50 C96 50 111 58 107 80 C103 66 94 62 78 62 C62 62 53 66 49 80Z" fill="#F4F4F4"/>
+<path d="M58 60 C66 54 90 54 98 60" stroke="#E0E0E0" stroke-width="3" fill="none"/>
+<!-- brows, glasses -->
+<g stroke="#D8D8D8" stroke-width="4" stroke-linecap="round"><path d="M58 78 q7 -4 14 0"/><path d="M84 78 q7 -4 14 0"/></g>
+<g fill="#FFFFFF" fill-opacity=".35" stroke="#1E1E1E" stroke-width="3"><rect x="54" y="82" width="20" height="16" rx="6"/><rect x="82" y="82" width="20" height="16" rx="6"/></g>
+<line x1="74" y1="89" x2="82" y2="89" stroke="#1E1E1E" stroke-width="2.5"/>
+<g fill="#3A2A1E"><circle cx="64" cy="90" r="2.6"/><circle cx="92" cy="90" r="2.6"/></g>
+<path d="M76 98 q2 8 -3 10" stroke="#D49C7A" stroke-width="2" fill="none"/>
+<path d="M64 112 Q78 124 92 112" stroke="#9E4A3A" stroke-width="3" fill="none" stroke-linecap="round"/>
+<g fill="#F4A6A0" opacity=".6"><circle cx="56" cy="106" r="5"/><circle cx="100" cy="106" r="5"/></g>
+<!-- cola can + hand -->
+<rect x="116" y="150" width="20" height="34" rx="4" fill="#D2232A"/><rect x="116" y="150" width="20" height="5" rx="2" fill="#C9C9C9"/>
+<path d="M118 166 q8 -6 16 0" stroke="#fff" stroke-width="2" fill="none"/>
+<ellipse cx="126" cy="176" rx="12" ry="8" fill="#F0C2A0"/>
+<!-- timeline -->
+<g font-family="Montserrat,Inter,Arial,sans-serif">
+<text x="160" y="22" font-size="10" font-weight="900" fill="#D2232A" letter-spacing="1.2">ORACLE OF OMAHA</text>
+<text x="160" y="36" font-size="18" font-weight="900" fill="#0E2350">1930–2026</text>
+<line x1="168" y1="50" x2="168" y2="188" stroke="#BFD2F0" stroke-width="3"/>
+<g font-size="9.5" font-weight="800" fill="#0E2350">
+<circle cx="168" cy="56" r="6" fill="#25539E"/><text x="180" y="54">1930</text><text x="180" y="64" font-weight="600" font-size="8.5" fill="#44546A">Born in Omaha</text>
+<circle cx="168" cy="88" r="6" fill="#4F9C6A"/><text x="180" y="86">1957</text><text x="180" y="96" font-weight="600" font-size="8.5" fill="#44546A">$31,500 house, for life</text>
+<circle cx="168" cy="120" r="6" fill="#C9853D"/><text x="180" y="118">1970</text><text x="180" y="128" font-weight="600" font-size="8.5" fill="#44546A">Berkshire chairman</text>
+<circle cx="168" cy="152" r="6" fill="#8E5BC4"/><text x="180" y="150">$1.1 trn</text><text x="180" y="160" font-weight="600" font-size="8.5" fill="#44546A">from a failing textile mill</text>
+<circle cx="168" cy="182" r="6" fill="#D2232A"/><text x="180" y="180">2026</text><text x="180" y="190" font-weight="600" font-size="8.5" fill="#44546A">Steps down Sept; dies at 96</text></g></g>
+</svg>
