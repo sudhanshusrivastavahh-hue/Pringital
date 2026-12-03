@@ -1,0 +1,28 @@
+<svg viewBox="0 0 300 200" role="img" aria-label="Illustration: D. Gukesh at the chessboard in Cologny, with the score Sindarov 4.5, Gukesh 2.5 after seven games">
+<rect width="300" height="200" fill="#F4EBDD"/>
+<circle cx="86" cy="80" r="62" fill="#E4D3B5"/>
+<!-- Gukesh -->
+<path d="M30 200 C32 152 54 138 86 138 C118 138 140 152 142 200Z" fill="#1B3A7A"/>
+<path d="M74 138 L86 156 L98 138Z" fill="#fff"/>
+<rect x="76" y="118" width="20" height="22" rx="6" fill="#A8734F"/>
+<ellipse cx="86" cy="92" rx="27" ry="32" fill="#B58058"/>
+<path d="M58 86 C55 60 70 52 86 52 C104 52 117 60 114 86 C111 72 102 66 86 66 C70 66 62 72 58 86Z" fill="#141414"/>
+<path d="M62 70 C70 58 100 56 112 70 C102 64 74 64 62 70Z" fill="#141414"/>
+<g fill="#141414"><ellipse cx="75" cy="92" rx="3" ry="2.6"/><ellipse cx="97" cy="92" rx="3" ry="2.6"/></g>
+<g stroke="#141414" stroke-width="2.4" stroke-linecap="round"><path d="M68 84 q7 -3 13 0"/><path d="M91 84 q7 -3 13 0"/></g>
+<path d="M78 110 Q86 114 94 110" stroke="#6E3A26" stroke-width="2" fill="none" stroke-linecap="round"/>
+<path d="M112 170 l26 -22" stroke="#B58058" stroke-width="10" stroke-linecap="round"/>
+<!-- board -->
+<g transform="translate(150 118) skewX(-14)">
+<rect width="128" height="64" fill="#7A4A26"/>
+<g fill="#F4EBDD"><rect x="0" y="0" width="16" height="16"/><rect x="32" y="0" width="16" height="16"/><rect x="64" y="0" width="16" height="16"/><rect x="96" y="0" width="16" height="16"/><rect x="16" y="16" width="16" height="16"/><rect x="48" y="16" width="16" height="16"/><rect x="80" y="16" width="16" height="16"/><rect x="112" y="16" width="16" height="16"/><rect x="0" y="32" width="16" height="16"/><rect x="32" y="32" width="16" height="16"/><rect x="64" y="32" width="16" height="16"/><rect x="96" y="32" width="16" height="16"/><rect x="16" y="48" width="16" height="16"/><rect x="48" y="48" width="16" height="16"/><rect x="80" y="48" width="16" height="16"/><rect x="112" y="48" width="16" height="16"/></g></g>
+<g fill="#141414"><path d="M186 110 h10 l-2 -14 a6 6 0 1 0 -6 0z"/><path d="M226 104 h12 l-2 -18 l4 -6 h-16 l4 6z"/></g>
+<g fill="#fff" stroke="#141414" stroke-width="1.2"><path d="M246 112 h10 l-2 -12 a5 5 0 1 0 -6 0z"/></g>
+<!-- score -->
+<g font-family="Georgia,serif" font-weight="700">
+<rect x="160" y="14" width="128" height="72" fill="#fff" stroke="#1A1A1A"/>
+<text x="224" y="30" text-anchor="middle" font-size="9" fill="#A3161C" letter-spacing="1.5">AFTER GAME 7</text>
+<text x="172" y="52" font-size="13" fill="#1A1A1A">Sindarov</text><text x="278" y="52" text-anchor="end" font-size="16" fill="#1A1A1A">4½</text>
+<text x="172" y="74" font-size="13" fill="#1B3A7A">Gukesh</text><text x="278" y="74" text-anchor="end" font-size="16" fill="#1B3A7A">2½</text>
+<line x1="168" y1="59" x2="280" y2="59" stroke="#ccc"/></g>
+</svg>

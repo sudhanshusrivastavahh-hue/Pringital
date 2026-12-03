@@ -1,0 +1,15 @@
+<svg viewBox="0 0 300 170" role="img" aria-label="Chart: India's Human Development Index rose from 0.436 in 1990 to 0.700 in 2025, reaching the 'high' threshold for the first time">
+<rect width="300" height="170" fill="#FBF8F1"/>
+<g font-family="Georgia,serif" fill="#333" font-size="9">
+<line x1="34" y1="20" x2="34" y2="140" stroke="#999"/><line x1="34" y1="140" x2="290" y2="140" stroke="#999"/>
+<line x1="34" y1="38" x2="290" y2="38" stroke="#D2232A" stroke-dasharray="5 4" stroke-width="1.4"/>
+<text x="290" y="33" text-anchor="end" fill="#D2232A" font-weight="700" font-style="italic">“High” line: 0.700</text>
+<text x="30" y="141" text-anchor="end">0.40</text><text x="30" y="41" text-anchor="end">0.70</text>
+<text x="34" y="154">1990</text><text x="150" y="154" text-anchor="middle">2010</text><text x="290" y="154" text-anchor="end">2025</text></g>
+<polyline fill="none" stroke="#1B3A7A" stroke-width="3" stroke-linejoin="round" points="34,128 70,114 106,98 142,80 178,64 214,54 250,48 268,46 290,38"/>
+<circle cx="34" cy="128" r="4" fill="#1B3A7A"/><circle cx="290" cy="38" r="6" fill="#D2232A" stroke="#fff" stroke-width="2"/>
+<g font-family="Georgia,serif" font-weight="700"><text x="44" y="137" font-size="11" fill="#1B3A7A">0.436</text>
+<text x="284" y="62" text-anchor="end" font-size="20" fill="#D2232A">0.700</text>
+<text x="288" y="128" text-anchor="end" font-size="10" fill="#333" font-style="italic">Life expectancy 72.5 yrs · schooling 13 yrs</text></g>
+<text x="150" y="166" text-anchor="middle" font-family="Georgia,serif" font-size="7.5" fill="#777">Shape of the line is illustrative; end points from UNDP HDR 2026</text>
+</svg>

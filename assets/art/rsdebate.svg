@@ -1,0 +1,30 @@
+<svg viewBox="0 0 300 260" role="img" aria-label="Illustration: Mallikarjun Kharge and Amit Shah facing each other across the Rajya Sabha floor, with speech bubbles reading Manusmriti, RSS, Golwalkar and Sharia, Quran">
+<rect width="300" height="260" fill="#F3EEE3"/>
+<path d="M20 250 A130 130 0 0 1 280 250" fill="none" stroke="#C9B99A" stroke-width="16"/>
+<path d="M46 250 A104 104 0 0 1 254 250" fill="none" stroke="#B79E77" stroke-width="12"/>
+<path d="M70 250 A80 80 0 0 1 230 250" fill="none" stroke="#9C7F57" stroke-width="10"/>
+<rect x="128" y="196" width="44" height="30" fill="#7A2E2E"/><rect x="122" y="192" width="56" height="6" fill="#5A1E1E"/>
+<text x="150" y="216" text-anchor="middle" font-family="Georgia,serif" font-size="8" fill="#F3EEE3" letter-spacing="1">CHAIR</text>
+<g transform="translate(70 128)"><!-- Kharge -->
+<path d="M-38 74 C-38 44 -22 36 0 36 C22 36 38 44 38 74Z" fill="#FAF8F2" stroke="#2A2A2A" stroke-width="1.5"/>
+<ellipse cx="0" cy="0" rx="25" ry="30" fill="#B9825E" stroke="#2A2A2A" stroke-width="1.5"/>
+<path d="M-25 -6 C-26 -28 -11 -34 0 -34 C13 -34 26 -28 25 -6 C21 -18 13 -22 0 -22 C-13 -22 -21 -18 -25 -6Z" fill="#F2F2F2" stroke="#2A2A2A" stroke-width="1"/>
+<g fill="none" stroke="#1E1E1E" stroke-width="2.4"><rect x="-19" y="-6" width="15" height="11" rx="2.5"/><rect x="4" y="-6" width="15" height="11" rx="2.5"/><line x1="-4" y1="-1" x2="4" y2="-1"/></g>
+<path d="M-8 16 Q0 20 8 16" stroke="#5A3420" stroke-width="2" fill="none"/>
+<path d="M30 46 L58 26" stroke="#B9825E" stroke-width="9" stroke-linecap="round"/><circle cx="60" cy="24" r="6" fill="#B9825E"/>
+<text y="92" text-anchor="middle" font-family="Georgia,serif" font-size="11" font-weight="700" fill="#1A1A1A">KHARGE</text></g>
+<g transform="translate(230 128)"><!-- Shah -->
+<path d="M-38 74 C-38 44 -22 36 0 36 C22 36 38 44 38 74Z" fill="#EFE6CF" stroke="#2A2A2A" stroke-width="1.5"/>
+<path d="M-38 74 C-36 52 -27 42 -13 38 L-8 74Z" fill="#6E5229"/><path d="M38 74 C36 52 27 42 13 38 L8 74Z" fill="#6E5229"/>
+<ellipse cx="0" cy="0" rx="26" ry="30" fill="#C08A63" stroke="#2A2A2A" stroke-width="1.5"/>
+<path d="M-25 -9 C-24 -27 -9 -33 0 -33 C10 -33 24 -27 25 -9 C19 -19 11 -22 0 -22 C-11 -22 -19 -19 -25 -9Z" fill="#9C9C9C"/>
+<path d="M-22 9 C-21 30 -9 32 0 32 C9 32 21 30 22 9 C15 17 9 19 0 19 C-9 19 -15 17 -22 9Z" fill="#D9D9D9" stroke="#2A2A2A" stroke-width="1"/>
+<g fill="#1E1E1E"><circle cx="-9" cy="-2" r="2.6"/><circle cx="9" cy="-2" r="2.6"/></g>
+<path d="M-30 46 L-58 26" stroke="#C08A63" stroke-width="9" stroke-linecap="round"/><circle cx="-60" cy="24" r="6" fill="#C08A63"/>
+<text y="92" text-anchor="middle" font-family="Georgia,serif" font-size="11" font-weight="700" fill="#1A1A1A">SHAH</text></g>
+<g font-family="Georgia,serif" font-size="12" font-style="italic" font-weight="700">
+<path d="M14 14 h120 a6 6 0 0 1 6 6 v34 a6 6 0 0 1 -6 6 h-70 l-10 12 v-12 h-40 a6 6 0 0 1 -6 -6 v-34 a6 6 0 0 1 6 -6z" fill="#fff" stroke="#1A1A1A" stroke-width="1.5"/>
+<text x="74" y="33" text-anchor="middle" fill="#A3161C">Manusmriti? RSS?</text><text x="74" y="49" text-anchor="middle" fill="#A3161C">Golwalkar?</text>
+<path d="M166 14 h120 a6 6 0 0 1 6 6 v34 a6 6 0 0 1 -6 6 h-40 v12 l-10 -12 h-70 a6 6 0 0 1 -6 -6 v-34 a6 6 0 0 1 6 -6z" fill="#fff" stroke="#1A1A1A" stroke-width="1.5"/>
+<text x="226" y="33" text-anchor="middle" fill="#1B3A7A">And Sharia?</text><text x="226" y="49" text-anchor="middle" fill="#1B3A7A">The Quran?</text></g>
+</svg>

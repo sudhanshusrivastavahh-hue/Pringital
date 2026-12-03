@@ -1,0 +1,35 @@
+<svg viewBox="0 0 300 250" role="img" aria-label="Graphic: Delimitation Bill passed by both Houses. Lok Sabha 363 for, 166 against; Rajya Sabha 177 for, 65 against. Lok Sabha up to 850 seats, 33% for women, state Assemblies up to 650. Next: ratification by at least half the states and the President's assent">
+<rect width="300" height="250" fill="#F3EEE3"/>
+<rect width="300" height="34" fill="#D2232A"/>
+<g font-family="Georgia,serif" font-weight="700" text-anchor="middle">
+<text x="150" y="15" font-size="9" fill="#FFE1E2" letter-spacing="1.5">DELIMITATION BILL</text>
+<text x="150" y="29" font-size="13.5" fill="#fff">PASSED BY BOTH HOUSES</text></g>
+<!-- parliament illustration -->
+<g transform="translate(150 118)">
+<ellipse cx="0" cy="22" rx="44" ry="8" fill="#C9B99A"/>
+<path d="M-42 20 V-4 A42 14 0 0 1 42 -4 V20Z" fill="#E7D9BF" stroke="#8A6A3A" stroke-width="1.2"/>
+<g stroke="#8A6A3A" stroke-width="1.4"><line x1="-34" y1="-6" x2="-34" y2="20"/><line x1="-24" y1="-9" x2="-24" y2="20"/><line x1="-14" y1="-11" x2="-14" y2="20"/><line x1="-4" y1="-12" x2="-4" y2="20"/><line x1="6" y1="-12" x2="6" y2="20"/><line x1="16" y1="-11" x2="16" y2="20"/><line x1="26" y1="-9" x2="26" y2="20"/><line x1="36" y1="-6" x2="36" y2="20"/></g>
+<path d="M-42 -4 A42 14 0 0 1 42 -4" fill="none" stroke="#8A6A3A" stroke-width="3"/>
+<line x1="0" y1="-16" x2="0" y2="-40" stroke="#5B5B5B" stroke-width="1.5"/>
+<path d="M0 -40 h14 v4 h-14z" fill="#FF9933"/><path d="M0 -36 h14 v4 h-14z" fill="#fff"/><path d="M0 -32 h14 v4 h-14z" fill="#138808"/></g>
+<g font-family="Georgia,serif" text-anchor="middle">
+<!-- Lok Sabha -->
+<rect x="8" y="42" width="88" height="124" fill="#fff" stroke="#1A1A1A"/>
+<rect x="8" y="42" width="88" height="20" fill="#1A1A1A"/><text x="52" y="56" font-size="11" font-weight="700" fill="#fff">LOK SABHA</text>
+<text x="52" y="76" font-size="9" fill="#555" font-style="italic">For</text><text x="52" y="106" font-size="30" font-weight="700" fill="#1B3A7A">363</text>
+<text x="52" y="124" font-size="9" fill="#555" font-style="italic">Against</text><text x="52" y="152" font-size="24" font-weight="700" fill="#D2232A">166</text>
+<!-- Rajya Sabha -->
+<rect x="204" y="42" width="88" height="124" fill="#fff" stroke="#1A1A1A"/>
+<rect x="204" y="42" width="88" height="20" fill="#1A1A1A"/><text x="248" y="56" font-size="11" font-weight="700" fill="#fff">RAJYA SABHA</text>
+<text x="248" y="76" font-size="9" fill="#555" font-style="italic">For</text><text x="248" y="106" font-size="30" font-weight="700" fill="#1B3A7A">177</text>
+<text x="248" y="124" font-size="9" fill="#555" font-style="italic">Against</text><text x="248" y="152" font-size="24" font-weight="700" fill="#D2232A">65</text>
+<text x="150" y="160" font-size="8.5" font-style="italic" fill="#555">1 Dec · 3 Dec 2026</text>
+<!-- facts strip -->
+<g font-weight="700">
+<rect x="8" y="172" width="92" height="36" fill="#EFE9DC"/><text x="54" y="186" font-size="8" fill="#333">Lok Sabha up to</text><text x="54" y="202" font-size="14" fill="#D2232A">850 seats</text>
+<rect x="104" y="172" width="92" height="36" fill="#EFE9DC"/><text x="150" y="186" font-size="8" fill="#333">Women’s quota</text><text x="150" y="202" font-size="14" fill="#D2232A">33%</text>
+<rect x="200" y="172" width="92" height="36" fill="#EFE9DC"/><text x="246" y="186" font-size="8" fill="#333">Assemblies up to</text><text x="246" y="202" font-size="14" fill="#D2232A">650 seats</text></g>
+<rect x="8" y="213" width="284" height="31" fill="#1B3A7A"/>
+<text x="150" y="226" font-size="9" font-weight="700" fill="#F3C969">NEXT STEP</text>
+<text x="150" y="239" font-size="9" fill="#fff">Ratification by at least 14 of 28 states, then the President’s assent</text></g>
+</svg>

@@ -28,6 +28,12 @@ def arrow(url):
 
 # ------------------------------------------------------------------ illustrations (original)
 def art(kind):
+    if kind.startswith("jpg:"):
+        import base64
+        name, _, alt = kind[4:].partition("|")
+        fp = os.path.join(ROOT, "assets", "img", name + ".jpg")
+        b64 = base64.b64encode(open(fp, "rb").read()).decode()
+        return f'<img src="data:image/jpeg;base64,{b64}" alt="{esc(alt)}" style="width:100%;height:auto;display:block">'
     if kind.startswith("svg:"):
         fp = os.path.join(ROOT, "assets", "art", kind[4:] + ".svg")
         return open(fp, encoding="utf-8").read() if os.path.exists(fp) else ""
@@ -299,6 +305,12 @@ def paper_main(E):
         bandcls = "band featband"
     else:
         bandcls = "band"
+    if E.get("center") == "print4":
+        return f'''<main class="main p4">
+    <aside class="side l">{weatherbox(E.get("weather"))}{side(E["left"])}</aside>
+    {paper_center_print4(E)}
+    <aside class="side r">{side(E["right"])}</aside>
+  </main>'''
     return f'''<main class="main">
     <aside class="side l">{weatherbox(E.get("weather"))}{side(E["left"])}</aside>
     <section class="center">
@@ -326,6 +338,119 @@ def paper_main(E):
     </section>
     <aside class="side r">{side(E["right"])}</aside>
   </main>'''
+
+
+# ------------------------------------------------------------------ print-style centre (four columns)
+def paper_center_print4(E):
+    S, L, D, H, F = E["single"], E["lead"], E["second"], E["human"], E.get("feature")
+    latest = "".join(f'<li><b>{a(u, esc(h))}</b>{arrow(u)} <span>{esc(t)}</span></li>' for h, t, u in L["latest"])
+    more = "".join(f'<li><b>{a(u, esc(h))}</b>{arrow(u)} <span>{esc(t)}</span></li>' for h, t, u in D["more"])
+    ptr = "".join(f'<li>{a(u, esc(h))}{arrow(u)}</li>' for h, u in D["pointers"])
+    duo = "".join(f'<article><h3>{a(u, esc(h))}{arrow(u)}</h3><p>{esc(t)}</p></article>' for h, t, u in E["duo"])
+    if L.get("wide"):
+        lead_block = (f'<figure class="p4wide ill">{art(L["art"])}<figcaption>{esc(L.get("cap",""))}</figcaption></figure>'
+                      f'<div class="p4r1w"><p class="copy p4c3 p4drop">{L["copy"]} {arrow(L["url"])}</p>'
+                      f'<div class="p4also p4alsow"><div class="p4lab">LATEST</div><ul>{latest}</ul></div></div>')
+    else:
+        lead_block = (f'<div class="p4r1"><article class="p4lead"><p class="copy p4cols p4drop">{L["copy"]} {arrow(L["url"])}</p>'
+                      f'<div class="p4also"><div class="p4lab">LATEST</div><ul>{latest}</ul></div></article>'
+                      f'<figure class="p4art ill">{art(L["art"])}<figcaption>{esc(L.get("cap","Illustration: Pringital News"))}</figcaption></figure></div>')
+    feat = ""
+    if F:
+        feat = (f'<article class="p4feat"><div class="p4k">{F["k"]}</div><h2>{a(F["url"], esc(F["h"]))}</h2>'
+                f'<div class="p4fb"><figure class="ill">{art(F["art"])}<figcaption>Illustration: Pringital News</figcaption></figure>'
+                f'<p class="copy p4cols">{F["copy"]} {arrow(F["url"])}</p></div></article><div class="p4hr"></div>')
+    return f'''<section class="center p4c">
+      <header class="p4ban"><div class="p4k">{L["k"]}</div><h2>{a(L["url"], esc(L["h"]))}</h2>{('<p class="p4deck">'+esc(L["deck"])+'</p>') if L.get("deck") else ""}</header>
+      {lead_block}
+      <div class="p4hr"></div>
+      <div class="p4r2">
+        <article class="p4sec"><div class="p4k">{D["k"]}</div><h2>{a(D["url"], esc(D["h"]))}</h2>
+          <figure class="ill {"p4dimg" if D["art"].startswith("jpg:") else "p4aqi"}">{art(D["art"])}{(f'<figcaption>{esc(D["cap"])}</figcaption>') if D.get("cap") else ""}</figure><p class="copy">{D["copy"]} {arrow(D["url"])}</p>
+          <ul class="p4more">{more}</ul>{(f'<div class="p4lab">ALSO IN DELHI–NCR</div><ul class="p4ptr">{ptr}</ul>') if D["pointers"] else ""}</article>
+        <article class="p4single"><div class="p4k">{S["k"]}</div><h2>{a(S["url"], esc(S["h"]))}</h2>
+          <figure class="ill">{art(S["art"])}<figcaption>Graphic: Pringital News</figcaption></figure>
+          <p class="copy">{S["copy"]} {arrow(S["url"])}</p></article>
+      </div>
+      <div class="p4hr"></div>
+      {feat}
+      {"" if E.get("no_brief") else f'<div class="p4brief"><div class="p4lab p4bh">WORLD IN BRIEF</div>{duo}</div><div class="p4hr p4dbl"></div>'}
+      <article class="p4light"><figure class="ill">{art(H["art"])}</figure>
+        <div><div class="p4k">{H["k"]}</div><h2>{a(H["url"], esc(H["h"]))}</h2><p class="copy p4cols">{H["copy"]} {arrow(H["url"])}</p></div></article>
+    </section>'''
+
+
+P4_CSS = """
+/* print-style four-column centre */
+html[data-mode="paper"] #page:has(.main.p4){background:#FBF8F1;color:#1A1A1A;--ink:#1A1A1A;--ink-2:#1A1A1A;--ink-3:#4A4A4A;--muted:#4A4A4A;--accent:#1B3A7A;--accent-soft:#E6ECF7;--warm:#D2232A;--warm-ink:#A3161C;--rule:rgba(26,26,26,.25);--card:#FBF8F1;--paper:#FBF8F1;--hl:#EFE9DC;--bg:#FBF8F1}
+html[data-mode="paper"] .main.p4 .side li,html[data-mode="paper"] .main.p4 .side li a{color:#1A1A1A}
+html[data-mode="paper"] #page:has(.main.p4){--red:#D2232A;--hair:rgba(26,26,26,.18)}
+html[data-mode="paper"] .main.p4 .boxhead{background:#1A1A1A!important;color:#fff!important}
+html[data-mode="paper"] .main.p4 .side .k{color:#D2232A!important}
+html[data-mode="paper"] #page:has(.main.p4) .imprint,html[data-mode="paper"] #page:has(.main.p4) .imprint *{color:#1A1A1A!important}
+html[data-mode="paper"] .main.p4 .wx{background:#EFE9DC;border-color:rgba(26,26,26,.2)}
+html[data-mode="paper"] .main.p4 .wxt a{color:#1B3A7A}
+html[data-mode="paper"] .p4c .copy,html[data-mode="paper"] .p4c p,html[data-mode="paper"] .p4c li{color:#161616}
+.main.p4{--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--disp:"Playfair Display",Georgia,"Times New Roman",serif;--np:#1A1A1A;--nr:rgba(26,26,26,.28)}
+html[data-mode="paper"] .main.p4 .side li,html[data-mode="paper"] .main.p4 .side li a{font-family:var(--serif)}
+html[data-mode="paper"] .main.p4 .side .sh,html[data-mode="paper"] .main.p4 .side h2{font-family:var(--disp)}
+html[data-mode="paper"] .p4c{display:flex;flex-direction:column;gap:0;color:var(--np);padding:0 2px}
+.p4c a{color:inherit;text-decoration:none}
+.p4c .p4k{font:800 8.4px/1 Inter,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--warm);margin-bottom:3px}
+.p4c h2,.p4c h3,.p4c .p4drop::first-letter{font-variant-numeric:lining-nums}
+.p4c h2{font-family:var(--disp);font-weight:800;letter-spacing:-.005em;margin:0;text-wrap:balance;color:var(--np)}
+.p4c .copy{font-family:var(--serif);font-size:10.9px;line-height:1.36;text-align:justify;hyphens:auto;-webkit-hyphens:auto;word-spacing:-.02em;margin:0;color:#222}
+.p4c .p4cols{columns:2;column-gap:14px;column-rule:1px solid var(--nr)}
+.p4c figcaption{font:italic 8px/1.2 var(--serif);color:#555;margin-top:2px}
+.p4c .p4hr{height:0;border-top:1px solid var(--np);margin:7px 0}
+.p4c .p4dbl{border-top:3px double var(--np)}
+.p4c .p4lab{font:800 8px/1 Inter,Arial,sans-serif;letter-spacing:.18em;color:var(--warm);margin:5px 0 3px}
+.p4ban{text-align:center;border-bottom:1px solid var(--np);padding:1px 0 5px;margin-bottom:7px}
+.p4ban h2{font-size:31px;line-height:1.02;font-weight:900}
+.p4deck{font:italic 13px/1.3 var(--serif);margin:4px 0 0;color:#333}
+.p4r1{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:15px;flex:none}
+.p4lead{min-width:0;display:flex;flex-direction:column;justify-content:space-between}
+.p4lead .copy{font-size:11.4px;line-height:1.4;text-align:left;hyphens:manual}
+.p4drop::first-letter{font-family:var(--disp);float:left;font-size:44px;line-height:.86;font-weight:900;padding:3px 4px 0 0;color:var(--accent)}
+.p4also{border-top:1px solid var(--nr);margin-top:6px}
+.p4also ul,.p4more,.p4ptr{list-style:none;margin:0;padding:0}
+.p4also li,.p4more li{font-family:var(--serif);font-size:9.8px;line-height:1.3;padding:3px 0;border-bottom:1px dotted var(--nr)}
+.p4also li b,.p4more li b{font-family:var(--disp);font-size:11px}
+.p4art{margin:0;border-left:1px solid var(--nr);padding-left:15px;min-width:0}
+.p4art svg{width:100%;height:auto;display:block}
+.p4wide{margin:0 0 6px}
+.p4wide img{border:1px solid rgba(26,26,26,.35)}
+.p4r1w{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:14px}
+.p4r1w .p4c3{columns:3;column-gap:14px;column-rule:1px solid var(--nr);font-size:11.2px;line-height:1.38}
+.p4alsow{border-top:0;margin-top:0;border-left:1px solid var(--nr);padding-left:12px}
+.p4alsow .p4lab{margin-top:0}
+.p4r2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:15px}
+.p4r2 > article + article{border-left:1px solid var(--nr);padding-left:15px}
+.p4r2 h2{font-size:18.5px;line-height:1.1;margin-bottom:5px}
+.p4aqi{float:right;width:44%;margin:2px 0 4px 8px}
+.p4aqi svg{width:100%;height:auto;display:block}
+.p4dimg{margin:0 0 5px}
+.p4dimg img{border:1px solid rgba(26,26,26,.3)}
+.p4single figure{margin:0 0 4px}
+.p4single figure svg{width:100%;height:auto;display:block}
+.p4ptr li{font-family:var(--serif);font-size:9.8px;line-height:1.3;padding:2px 0 2px 9px;position:relative}
+.p4ptr li::before{content:"■";position:absolute;left:0;top:3px;font-size:6px;color:var(--warm)}
+.p4feat h2{font-size:22px;line-height:1.08;margin-bottom:6px}
+.p4fb{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:15px;align-items:start}
+.p4fb figure{margin:0}
+.p4fb figure svg{width:100%;height:auto;display:block}
+.p4fb .copy{border-left:1px solid var(--nr);padding-left:15px}
+.p4brief{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 13px}
+.p4bh{grid-column:1/-1;margin-top:0}
+.p4brief article{min-width:0}
+.p4brief article + article{border-left:1px solid var(--nr);padding-left:12px}
+.p4brief h3{font-variant-numeric:lining-nums;font-family:var(--disp);font-size:13px;line-height:1.14;margin:0 0 3px;font-weight:800}
+.p4brief p{font-family:var(--serif);font-size:9.8px;line-height:1.3;margin:0;color:#333}
+.p4light{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:minmax(0,.5fr) minmax(0,1.5fr);gap:14px;align-items:start}
+.p4light figure{margin:0}
+.p4light figure svg{width:100%;height:auto;display:block;border-radius:2px}
+.p4light h2{font-size:18px;line-height:1.1;margin-bottom:5px}
+"""
 
 
 # ------------------------------------------------------------------ web page
@@ -400,7 +525,9 @@ def build(E, tpl, tdate):
     head = tpl[:i_body].replace("</style>", A4_CSS + "</style>", 1) if "</style>" in tpl[:i_body] else tpl[:i_body]
     # last </style> in head gets the A4 rules
     j = tpl[:i_body].rfind("</style>")
-    head = tpl[:j] + A4_CSS + MAST_CSS + WX_CSS + tpl[j:i_body]
+    head = tpl[:j] + A4_CSS + MAST_CSS + WX_CSS + (P4_CSS if E.get("center") == "print4" else "") + tpl[j:i_body]
+    if E.get("center") == "print4":
+        head = head.replace("</head>", '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&display=swap">\n</head>', 1)
     head = head.replace("0,600;0,700;1,400;1,600", "0,600;0,700;0,800;0,900;1,400;1,600")
     i_main = tpl.index('<main class="main">')
     top = tpl[i_body:i_main]

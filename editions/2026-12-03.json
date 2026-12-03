@@ -1,0 +1,511 @@
+{
+ "layout": "classic",
+ "center": "print4",
+ "date": "2026-12-03",
+ "dateline": "Thursday, 3 December 2026",
+ "archive_h": "Parliament Passes Delimitation Bill; Women’s Quota Clears Rajya Sabha",
+ "archive_also": "India enters the UNDP’s ‘high’ human development group; Delhi air turns ‘very poor’; Panchayat returns for Season 5.",
+ "weather": [
+  [
+   "World",
+   "https://www.timeanddate.com/weather/"
+  ],
+  [
+   "Delhi",
+   "https://mausam.imd.gov.in/"
+  ],
+  [
+   "London",
+   "https://www.metoffice.gov.uk/"
+  ],
+  [
+   "New York",
+   "https://www.weather.gov/okx/"
+  ],
+  [
+   "Tokyo",
+   "https://www.jma.go.jp/jma/indexe.html"
+  ],
+  [
+   "Dubai",
+   "https://www.ncm.gov.ae/"
+  ],
+  [
+   "Sydney",
+   "http://www.bom.gov.au/nsw/forecasts/sydney.shtml"
+  ]
+ ],
+ "left": [
+  {
+   "name": "NATION",
+   "items": [
+    [
+     "Parliament",
+     "O’Brien likens delimitation to demonetisation",
+     "https://www.nationalheraldindia.com/politics/parliament-passes-delimitation-bill-after-marathon-debate-177-vote-in-favour"
+    ],
+    [
+     "Bihar",
+     "Tejashwi denies RJD cross-voting",
+     "https://indianopinion.org/rjd-mps-deny-cross-voting-on-delimitation-linked-womens-quota-bills/"
+    ],
+    [
+     "Maharashtra",
+     "Sule regrets Savitribai Phule remark",
+     "https://indianopinion.org/sule-regrets-savitribai-phule-remark-as-congress-seeks-apology/"
+    ],
+    [
+     "Punjab",
+     "Two AAP MLAs quit, join BJP",
+     "https://indianopinion.org/two-punjab-aap-mlas-quit-after-tickets-dropped-join-bjp/"
+    ],
+    [
+     "Haryana",
+     "Congress leader shot dead in Jhajjar",
+     "https://indianopinion.org/congress-leader-bijendra-majra-shot-dead-at-haryana-tea-shop/"
+    ],
+    [
+     "Kashmir",
+     "NIA searches Kulgam homes",
+     "https://indianopinion.org/nia-searches-multiple-locations-in-kulgam-district"
+    ],
+    [
+     "Bengal",
+     "Adhikari orders anti-graft overhaul",
+     "https://indianopinion.org/adhikari-orders-west-bengal-anti-corruption-branch-expansion"
+    ],
+    [
+     "Odisha",
+     "Spurious liquor kills seven in Baleshwar",
+     "https://enewsinsight.com/tni-morning-news-headlines-december-3-2026/"
+    ],
+    [
+     "Kerala",
+     "266 hospitalised after school biryani",
+     "https://www.beloud.com/news/150512672"
+    ],
+    [
+     "Science",
+     "VijayRaghavan first Indian at top Royal Society post",
+     "https://cracktarget.com/current-affairs-3-december-2026/"
+    ],
+    [
+     "Energy",
+     "Rawatbhata 700 MW unit goes critical",
+     "https://www.careerindia.com/news/school-assembly-news-headlines-today-december-3-2026-national-world-education-sports-069555.html"
+    ]
+   ]
+  },
+  {
+   "name": "BUSINESS",
+   "items": [
+    [
+     "Banks",
+     "Nationwide strike over IDBI sale",
+     "https://indianopinion.org/bank-unions-give-notice-of-nationwide-strike-on-3-december/"
+    ],
+    [
+     "Markets",
+     "GIFT Nifty points to a gap-up",
+     "https://indianopinion.org/gift-nifty-signals-gap-up-as-sensex-expiry-trading-focuses-on-rbi"
+    ],
+    [
+     "Gold",
+     "Rebounds past ₹1.27 lakh",
+     "https://indianopinion.org/gold-falls-rs-25486-and-silver-rs-71432-in-60-days"
+    ],
+    [
+     "AI",
+     "Jio, Accenture put $480 mn in venture",
+     "https://indianopinion.org/jio-accenture-plan-480-million-autonomous-ai-venture/"
+    ],
+    [
+     "Flipkart",
+     "Rohit Bhagat to be CEO from Feb",
+     "https://bestmediainfo.com/mediainfo/advertising/top-advertising-marketing-and-media-news-headlines-of-today-december-3-2026-12861584"
+    ],
+    [
+     "Tata",
+     "SP Group seeks ₹25,000 cr buyback",
+     "https://indianopinion.org/sp-group-seeks-tata-sons-buyback-for-rs-25000-crore-stake-sale/"
+    ],
+    [
+     "Listing",
+     "Foodlink shares rise after debut",
+     "https://indianopinion.org/foodlink-fb-shares-list-near-issue-price-gain-nearly-6"
+    ],
+    [
+     "Telecom",
+     "6.76 million new users in Oct",
+     "https://indianopinion.org/indias-telecom-subscribers-rose-by-6-76-million-in-october/"
+    ]
+   ]
+  },
+  {
+   "name": "MORE INDIA",
+   "items": [
+    [
+     "Careers",
+     "IIT Kanpur logs 817 offers",
+     "https://indianopinion.org/iit-placement-season-opens-with-offers-crore-plus-packages/"
+    ],
+    [
+     "UPSC",
+     "NDA, CDS forms close 22 Dec",
+     "https://indianopinion.org/upsc-to-issue-nda-cds-2027-notifications-on-2-december/"
+    ],
+    [
+     "Kerala",
+     "LPST rank holders end protest",
+     "https://indianopinion.org/kerala-lpst-rank-holders-end-150-day-protest-after-government-talks"
+    ],
+    [
+     "Bengaluru",
+     "L&T wins airport T2 order",
+     "https://indianopinion.org/lt-wins-major-order-for-bengaluru-airport-terminal-2-expansion/"
+    ],
+    [
+     "Gujarat",
+     "Six die in septic tanks",
+     "https://indianopinion.org/six-workers-died-in-separate-gujarat-septic-tank-incidents/"
+    ],
+    [
+     "Noida",
+     "Two rescued from PG fire",
+     "https://indianopinion.org/two-men-rescued-after-fire-at-noida-pg-accommodation/"
+    ],
+    [
+     "Odisha",
+     "Bali Jatra draws 93 lakh visitors",
+     "https://enewsinsight.com/tni-morning-news-headlines-december-3-2026/"
+    ]
+   ]
+  }
+ ],
+ "right": [
+  {
+   "name": "WORLD",
+   "items": [
+    [
+     "Senate",
+     "Jensen Huang faces public hearing",
+     "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    ],
+    [
+     "Kyiv",
+     "German embassy damaged in attacks",
+     "https://sg.news.yahoo.com/latest-news-bulletin-december-3rd-060032347.html"
+    ],
+    [
+     "NATO",
+     "Rubio meets divided allies",
+     "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-morning"
+    ],
+    [
+     "EU",
+     "Cyprus gets nod for Schengen",
+     "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-morning"
+    ],
+    [
+     "Syria",
+     "US declares it eligible for arms aid",
+     "https://www.aa.com.tr/en/world/morning-briefing-dec-3-2026/4146094"
+    ],
+    [
+     "Riyadh",
+     "Missile debris hits office tower",
+     "https://www.usmuslims.com/morning-briefing-dec-3-2026-385122h.htm"
+    ],
+    [
+     "Korea",
+     "Seoul: China hasn’t accepted North’s nukes",
+     "https://sg.news.yahoo.com/latest-news-bulletin-december-3rd-060032347.html"
+    ],
+    [
+     "Indonesia",
+     "17 killed in Papua riots",
+     "https://afreeque.com/en/news/day/2026-12-03"
+    ],
+    [
+     "UN",
+     "Palestine resolution wins 151 votes",
+     "https://afreeque.com/en/news/day/2026-12-03"
+    ],
+    [
+     "Bangladesh",
+     "Hasina to return later in December",
+     "https://theprint.in/world/foreign-news-schedule-for-dec-3-thursday/3116191/"
+    ],
+    [
+     "Words",
+     "Oxford picks ‘slopaganda’",
+     "https://www.careerindia.com/news/school-assembly-news-headlines-today-december-3-2026-national-world-education-sports-069555.html"
+    ],
+    [
+     "Football",
+     "Hakimi keeps African Ballon d’Or",
+     "https://afreeque.com/en/news/day/2026-12-03"
+    ]
+   ]
+  },
+  {
+   "name": "SCREEN & MUSIC",
+   "items": [
+    [
+     "Panchayat",
+     "Season 5 streams from today",
+     "https://indianopinion.org/panchayat-season-5-premieres-on-prime-video-on-3-december"
+    ],
+    [
+     "Nayanthara",
+     "Mookuthi Amman 2 on OTT Friday",
+     "https://indianopinion.org/mookuthi-amman-2-to-stream-on-jiohotstar-from-4-december/"
+    ],
+    [
+     "Herzog",
+     "23-film India retrospective",
+     "https://indianopinion.org/werner-herzog-to-tour-india-for-23-film-retrospective-in-january/"
+    ],
+    [
+     "Varanasi",
+     "Release may move from April",
+     "https://indianopinion.org/varanasi-may-shift-from-april-2027-release-reports-say/"
+    ],
+    [
+     "Sony LIV",
+     "Scam 2010 from 15 January",
+     "https://indianopinion.org/scam-2010-to-stream-on-sony-liv-from-15-january/"
+    ],
+    [
+     "Ads",
+     "Growth forecast cut to 6.2%",
+     "https://bestmediainfo.com/mediainfo/advertising/top-advertising-marketing-and-media-news-headlines-of-today-december-3-2026-12861584"
+    ]
+   ]
+  },
+  {
+   "name": "SPORT",
+   "items": [
+    [
+     "Chess",
+     "Gukesh draws Game 7; trails 2½–4½",
+     "https://cracktarget.com/current-affairs-3-december-2026/"
+    ],
+    [
+     "Cricket",
+     "Shastri mocks Gambhir after draw",
+     "https://indianopinion.org/ravi-shastri-mocks-gautam-gambhir-after-new-zealand-draw/"
+    ],
+    [
+     "PCB",
+     "Naqvi offers ‘four steps’ to India",
+     "https://indianopinion.org/naqvi-offers-india-two-steps-for-every-cricket-move/"
+    ],
+    [
+     "Women",
+     "Mandhana: stay alert for Champions Trophy",
+     "https://indianopinion.org/mandhana-urges-india-to-stay-alert-for-champions-trophy/"
+    ],
+    [
+     "IOA",
+     "Gagan Narang set to be president",
+     "https://cracktarget.com/current-affairs-3-december-2026/"
+    ],
+    [
+     "Boxing",
+     "Jyoti, Poonam advance at World Cup",
+     "https://www.careerindia.com/news/school-assembly-news-headlines-today-december-3-2026-national-world-education-sports-069555.html"
+    ],
+    [
+     "SA20",
+     "Smith invites Dhoni to join",
+     "https://indianopinion.org/graeme-smith-opens-sa20-door-to-ms-dhoni-after-ipl-retirement/"
+    ]
+   ]
+  }
+ ],
+ "lead": {
+  "k": "Lead · Parliament · Updated 4:30 pm",
+  "h": "Parliament Passes Delimitation Bill as Rajya Sabha Votes 177–65",
+  "cap": "Graphic: Pringital News",
+  "art": "jpg:delim-passed-2026-12-03|Graphic: Delimitation Bill passed by both Houses. Lok Sabha 363 votes for, 166 against; Rajya Sabha 177 for, 65 against. Next steps: ratification by at least half of the states and Presidential assent.",
+  "copy": "<span class=\"dl\">NEW DELHI:</span> The Rajya Sabha on Thursday passed the Constitution (132nd Amendment) Bill, 2026, by 177 votes to 65, two days after the Lok Sabha cleared it by 363 to 166. The package links the one-third quota for women to a fresh delimitation, lets the Lok Sabha grow to as many as 850 seats and state Assemblies to 650, and protects each state’s share of seats until 2051. Replying to the debate, Home Minister Amit Shah accused the Opposition of “creating unnecessary apprehensions” and assured southern states their representation would not fall. At least 14 of the 28 state legislatures must now ratify the Bill before it goes to the President.",
+  "url": "https://thelogicalindian.com/rajya-sabha-passes-delimitation-bill-136086/",
+  "latest": [
+   [
+    "Chidambaram warns of ‘gerrymandering’",
+    "He wants the Lok Sabha held at 543 seats for 25 more years.",
+    "https://www.nationalheraldindia.com/politics/parliament-passes-delimitation-bill-after-marathon-debate-177-vote-in-favour"
+   ],
+   [
+    "No RJD cross-voting in the Upper House",
+    "Opposition got 65 votes; there were no abstentions.",
+    "https://www.thequint.com/news/breaking-news/rajya-sabha-delimitation-bill-passes-after-debate"
+   ]
+  ],
+  "wide": true
+ },
+ "single": {
+  "k": "Development · UNDP",
+  "h": "India Enters the ‘High’ Human Development Group",
+  "art": "svg:hdi",
+  "copy": "<span class=\"dl\">NEW DELHI:</span> India’s Human Development Index for 2025 is 0.700, putting it in the UNDP’s ‘high’ category for the first time. The index has risen 60.6% since 1990, when it was 0.436. Life expectancy is 72.5 years.",
+  "url": "https://cracktarget.com/current-affairs-3-december-2026/"
+ },
+ "second": {
+  "k": "Delhi–NCR",
+  "h": "Fog and Smog: Delhi’s Air Turns ‘Very Poor’ at 307",
+  "art": "jpg:delhi-fog-2026-12-03|Illustration: Delhi skyline in smog with an air quality gauge reading 307, very poor",
+  "copy": "<span class=\"dl\">NEW DELHI:</span> Fog covered the capital on Thursday morning as the air slipped to ‘very poor’, with a CPCB AQI of 307 at 7 am. PM2.5 was the main pollutant at 53 stations; Sirifort read 393. The minimum fell to 10.8°C.",
+  "url": "https://telanganatoday.com/delhi-records-aqi-of-307-amid-moderate-fog-and-poor-visibility",
+  "more": [
+   [
+    "Cleanest November in a decade",
+    "But doctors warn better readings don’t undo lung damage.",
+    "https://indianopinion.org/delhi-reports-cleanest-november-air-in-a-decade-minister-says"
+   ]
+  ],
+  "pointers": [],
+  "cap": "Illustration: Pringital News"
+ },
+ "feature": {
+  "k": "Feature · World Chess Championship",
+  "h": "Gukesh Holds Game 7, but Sindarov Leads 4½–2½",
+  "art": "svg:chess",
+  "copy": "<span class=\"dl\">COLOGNY:</span> Defending world champion D. Gukesh drew the seventh game against Uzbekistan’s Javokhir Sindarov near Geneva, but the challenger still leads the 14-game match 4½–2½ with seven games left. The match opened with three straight draws before Sindarov pulled ahead. Gukesh, who in 2024 became the youngest undisputed world champion, now needs wins in the second half to keep his crown. The match runs at the Fondation Martin Bodmer until 12 December.",
+  "url": "https://cracktarget.com/current-affairs-3-december-2026/"
+ },
+ "duo": [
+  [
+   "Huang before the Senate",
+   "Nvidia’s chief faces his first public questioning on chip export controls.",
+   "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+  ],
+  [
+   "German embassy hit in Kyiv",
+   "Russian attacks also damaged a Ukrainian opera centre.",
+   "https://sg.news.yahoo.com/latest-news-bulletin-december-3rd-060032347.html"
+  ],
+  [
+   "Pakistan to join Saudi response",
+   "Islamabad set to act against Houthi attacks.",
+   "https://theprint.in/world/foreign-news-schedule-for-dec-3-thursday/3116191/"
+  ],
+  [
+   "Cyprus cleared for Schengen",
+   "Brussels gives the island the green light.",
+   "https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-morning"
+  ]
+ ],
+ "band": [
+  {
+   "sec": "Delhi",
+   "items": [
+    [
+     "Very poor at 307",
+     "Fog and PM2.5 across 53 stations.",
+     "https://telanganatoday.com/delhi-records-aqi-of-307-amid-moderate-fog-and-poor-visibility"
+    ],
+    [
+     "Cleanest November in decade",
+     "PM2.5 average down to 77.",
+     "https://indianopinion.org/delhi-reports-cleanest-november-air-in-a-decade-minister-says"
+    ],
+    [
+     "10.8°C minimum",
+     "Winter chill deepens.",
+     "https://thepatriot.in/delhi-ncr/delhi-records-10-8-degrees-celsius-aqi-in-very-poor-category-92838"
+    ],
+    [
+     "MCD greening plan",
+     "869 garbage spots in 100 days.",
+     "https://thepatriot.in/delhi-ncr/delhi-records-10-8-degrees-celsius-aqi-in-very-poor-category-92838"
+    ]
+   ]
+  },
+  {
+   "sec": "Money",
+   "items": [
+    [
+     "Bank strike today",
+     "Branches may be hit.",
+     "https://indianopinion.org/bank-unions-give-notice-of-nationwide-strike-on-3-december/"
+    ],
+    [
+     "NPS names change",
+     "New rules from 1 December.",
+     "https://indianopinion.org/nps-rules-change-with-new-scheme-names-and-pop-charges/"
+    ],
+    [
+     "Gold rebounds",
+     "₹1,27,740 per 10 g.",
+     "https://indianopinion.org/gold-falls-rs-25486-and-silver-rs-71432-in-60-days"
+    ],
+    [
+     "RBI on Friday",
+     "Rate decision awaited.",
+     "https://indianopinion.org/gift-nifty-signals-gap-up-as-sensex-expiry-trading-focuses-on-rbi"
+    ]
+   ]
+  },
+  {
+   "sec": "Health",
+   "items": [
+    [
+     "Cancer AI challenge",
+     "CATCH 2.0 invites teams.",
+     "https://cracktarget.com/current-affairs-3-december-2026/"
+    ],
+    [
+     "Kerala food poisoning",
+     "266 in hospital.",
+     "https://www.beloud.com/news/150512672"
+    ],
+    [
+     "Fortified atta pilot",
+     "Chennai ration shops.",
+     "https://cracktarget.com/current-affairs-3-december-2026/"
+    ],
+    [
+     "Doctors’ air warning",
+     "Lungs need more than one good month.",
+     "https://indianopinion.org/delhi-reports-cleanest-november-air-in-a-decade-minister-says"
+    ]
+   ]
+  },
+  {
+   "sec": "Useful",
+   "items": [
+    [
+     "NDA, CDS 2027",
+     "Apply by 22 December.",
+     "https://indianopinion.org/upsc-to-issue-nda-cds-2027-notifications-on-2-december/"
+    ],
+    [
+     "Bank holidays",
+     "Dates differ by state.",
+     "https://indianopinion.org/december-bank-closures-vary-by-state-outlets-differ-on-total/"
+    ],
+    [
+     "PM Vishwakarma",
+     "Apply online or at CSCs.",
+     "https://indianopinion.org/pm-vishwakarma-applicants-can-apply-online-or-through-csc-centres/"
+    ],
+    [
+     "HMD Rise phone",
+     "₹9,999, AI in 22 languages.",
+     "https://indianopinion.org/hmd-rise-launched-at-rs-9999-with-22-language-ai-assistant/"
+    ]
+   ]
+  }
+ ],
+ "human_zone": "Lighter side",
+ "human": {
+  "k": "Lighter Side · Streaming",
+  "h": "Phulera Is Back: Panchayat Returns for Season 5",
+  "art": "svg:phulera",
+  "copy": "<span class=\"dl\">MUMBAI:</span> Pack a bag for Phulera. Panchayat Season 5 streams on Prime Video from today, and the village has a new pradhan: Kranti Devi, who beat Manju Devi by 73 votes, with Banrakas as pradhanpati.",
+  "url": "https://indianopinion.org/panchayat-season-5-premieres-on-prime-video-on-3-december"
+ },
+ "no_brief": true
+}
