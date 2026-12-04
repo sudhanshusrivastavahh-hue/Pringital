@@ -8,6 +8,9 @@ the "Share on WhatsApp" button. If PDF generation fails, fix it before pushing. 
 
 ## Front-page layout standard (the editor's standing rules — apply to every new edition)
 
+These are the default for every edition, **except when the editor asks for a different layout** —
+then follow his new instructions for that edition instead.
+
 Build with `"center": "print4"`; `editions/2026-12-04.json` is the reference edition.
 
 - **Links:** every headline and ↗ opens the exact news article. Never link round-up, aggregator or
