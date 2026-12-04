@@ -57,6 +57,7 @@
     if (voice) { u.voice = voice; u.lang = voice.lang; } else u.lang = 'en-IN';
     u.rate = 0.98;
     u.onend = function () { if (state === 'playing') { idx++; speak(); } };
+    u.onerror = function (ev) { if (ev && ev.error === 'not-allowed') blocked(); };
     synth.speak(u);
     clearInterval(guard); guard = setInterval(function () { if (synth.speaking && !synth.paused) { synth.pause(); synth.resume(); } }, 10000);
   }
@@ -75,6 +76,20 @@
     intro.currentTime = 0; intro.onended = next;
     var p = intro.play(); if (p && p.catch) p.catch(next);
   }
+  // Opened from the PDF or a shared link (…/#listen): start at once. If the browser
+  // insists on a tap first, the player bar waits with a single play button.
+  function blocked() { state = 'paused'; inIntro = false; clearInterval(guard); try { synth.cancel(); } catch (e) {}
+    bar.hidden = false; icon(true); st.textContent = 'Tap ▶ to start the bulletin'; }
+  if (/^#listen$/.test(location.hash)) {
+    var auto = function () {
+      state = 'playing'; icon(false); bar.hidden = false; st.textContent = '♪ Pringital signature tune…'; inIntro = true;
+      intro.currentTime = 0;
+      intro.onended = function () { inIntro = false; intro.onended = null; load().then(function () {
+        if (state !== 'playing') return; if (!paras) { blocked(); return; } setTimeout(speak, 300); }); };
+      var p = intro.play(); if (p && p.catch) p.catch(function () { blocked(); });
+    };
+    if (document.readyState === 'complete') auto(); else window.addEventListener('load', auto);
+  }
   links.forEach(function (a) { a.addEventListener('click', function (e) {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
     e.preventDefault();
@@ -82,6 +97,7 @@
   }); });
   pp.onclick = function () {
     if (state === 'playing') { state = 'paused'; intro.pause(); if (synth) synth.pause(); icon(true); st.textContent = 'Paused'; return; }
+    if (state === 'paused' && st.textContent.indexOf('Tap') === 0) { begin(); return; }
     if (state === 'paused') { state = 'playing'; icon(false);
       if (inIntro) { st.textContent = '♪ Pringital signature tune…'; intro.play(); return; }
       if (synth.paused) { synth.resume(); st.textContent = 'Reading ' + (idx + 1) + ' of ' + paras.length; } else speak(); return; }

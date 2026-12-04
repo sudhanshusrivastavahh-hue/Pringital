@@ -1,0 +1,18 @@
+<svg viewBox="0 0 300 170" role="img" aria-label="Graphic: Delhi air quality index 310, very poor, on a foggy Friday morning; temperatures 9 to 24 degrees">
+<defs><linearGradient id="fogs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9B8D9"/><stop offset="1" stop-color="#F1D6B8"/></linearGradient></defs>
+<rect width="300" height="170" fill="url(#fogs)"/>
+<circle cx="70" cy="44" r="18" fill="#F7E3A1" opacity=".8"/>
+<g fill="#7A6A8C" opacity=".75"><path d="M10 150 V112 h18 v-8 h22 v8 h18 v38z"/><path d="M60 150 l6 -70 h8 l6 70z"/><path d="M92 150 V120 h40 v30z"/></g>
+<g fill="#fff" opacity=".55"><rect x="0" y="118" width="160" height="8" rx="4"/><rect x="20" y="134" width="150" height="6" rx="3"/></g>
+<g transform="translate(222 96)">
+<path d="M-62 0 A62 62 0 0 1 -43.8 -43.8" stroke="#4CAF50" stroke-width="14" fill="none"/>
+<path d="M-43.8 -43.8 A62 62 0 0 1 0 -62" stroke="#F3C969" stroke-width="14" fill="none"/>
+<path d="M0 -62 A62 62 0 0 1 43.8 -43.8" stroke="#F08A3C" stroke-width="14" fill="none"/>
+<path d="M43.8 -43.8 A62 62 0 0 1 62 0" stroke="#D2232A" stroke-width="14" fill="none"/>
+<line x1="0" y1="0" x2="40" y2="-40" stroke="#0E2350" stroke-width="5" stroke-linecap="round"/><circle r="7" fill="#0E2350"/>
+<g font-family="Montserrat,Inter,Arial,sans-serif" font-weight="900" text-anchor="middle">
+<text y="34" font-size="32" fill="#D2232A">310</text><text y="52" font-size="11" fill="#0E2350" letter-spacing="1">VERY POOR</text></g></g>
+<g font-family="Montserrat,Inter,Arial,sans-serif" font-weight="800">
+<rect x="10" y="10" width="112" height="22" rx="11" fill="#0E2350"/><text x="66" y="25" text-anchor="middle" font-size="10.5" fill="#fff">DELHI · FRI MORNING</text>
+<text x="12" y="162" font-size="11" fill="#0E2350">Fog · 9°C to 24°C</text></g>
+</svg>

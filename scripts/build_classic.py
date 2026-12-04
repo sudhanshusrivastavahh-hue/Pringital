@@ -282,8 +282,10 @@ def side(blocks):
     out = []
     for i, b in enumerate(blocks):
         out.append(f'<div class="boxhead{" sub" if i else ""}">{b["name"]}</div><ul>')
-        for k, h, u in b["items"]:
-            out.append(f'<li><span class="k">{esc(k)}</span>{a(u, esc(h))}{arrow(u)}</li>')
+        for it in b["items"]:
+            k, h, u = it[:3]
+            intro = f'<span class="si">{esc(it[3])}</span>' if len(it) > 3 else ""
+            out.append(f'<li><span class="k">{esc(k)}</span>{a(u, esc(h))}{arrow(u)}{intro}</li>')
         out.append('</ul>')
     return "".join(out)
 
@@ -317,7 +319,7 @@ def paper_main(E):
       <div class="topblock">
         <article class="single"><span class="kick">{S["k"]}</span><h2>{a(S["url"], esc(S["h"]))}</h2>
           <figure class="ill">{art(S["art"])}<figcaption>Illustration: Pringital News</figcaption></figure>
-          <p class="copy">{S["copy"]} {arrow(S["url"])}</p></article>
+          <p class="copy">{S["copy"]} {arrow(S["url"])}</p>{fill(S.get("fill", []))}</article>
         <article class="lead"><span class="kick">{L["k"]}</span><h2>{a(L["url"], esc(L["h"]))}</h2>
           <div class="leadflow"><figure class="ill">{art(L["art"])}<figcaption>Illustration: Pringital News</figcaption></figure>
             <p class="copy">{L["copy"]} {arrow(L["url"])}</p></div>
@@ -341,6 +343,12 @@ def paper_main(E):
 
 
 # ------------------------------------------------------------------ print-style centre (four columns)
+def fill(items):
+    if not items:
+        return ""
+    return '<div class="p4fill">' + "".join(f'<article class="p4bf"><h3>{a(u, esc(h))}</h3><p>{esc(t)} {arrow(u)}</p></article>' for h, t, u in items) + '</div>'
+
+
 def paper_center_print4(E):
     S, L, D, H, F = E["single"], E["lead"], E["second"], E["human"], E.get("feature")
     latest = "".join(f'<li><b>{a(u, esc(h))}</b>{arrow(u)} <span>{esc(t)}</span></li>' for h, t, u in L["latest"])
@@ -351,6 +359,13 @@ def paper_center_print4(E):
         lead_block = (f'<figure class="p4wide ill">{art(L["art"])}<figcaption>{esc(L.get("cap",""))}</figcaption></figure>'
                       f'<div class="p4r1w"><p class="copy p4c3 p4drop">{L["copy"]} {arrow(L["url"])}</p>'
                       f'<div class="p4also p4alsow"><div class="p4lab">LATEST</div><ul>{latest}</ul></div></div>')
+    elif L.get("three"):
+        briefs = "".join(f'<article class="p4bf"><h3>{a(u, esc(h))}</h3><p>{esc(t)} {arrow(u)}</p></article>' for h, t, u in L["briefs"])
+        lfill = fill(L.get("fill", []))
+        lead_block = (f'<div class="p4r3"><div class="p4lm"><header class="p4ban"><div class="p4k">{L["k"]}</div><h2>{a(L["url"], esc(L["h"]))}</h2></header>'
+                      f'<div class="p4lmi"><div class="p4l1"><p class="copy p4drop">{L["copy"]} {arrow(L["url"])}</p>{lfill}</div>'
+                      f'<figure class="p4art3 ill">{art(L["art"])}<figcaption>{esc(L.get("cap",""))}</figcaption></figure></div></div>'
+                      f'<aside class="p4rb"><div class="p4lab">ALSO TODAY</div>{briefs}</aside></div>')
     else:
         lead_block = (f'<div class="p4r1"><article class="p4lead"><p class="copy p4cols p4drop">{L["copy"]} {arrow(L["url"])}</p>'
                       f'<div class="p4also"><div class="p4lab">LATEST</div><ul>{latest}</ul></div></article>'
@@ -361,22 +376,23 @@ def paper_center_print4(E):
                 f'<div class="p4fb"><figure class="ill">{art(F["art"])}<figcaption>Illustration: Pringital News</figcaption></figure>'
                 f'<p class="copy p4cols">{F["copy"]} {arrow(F["url"])}</p></div></article><div class="p4hr"></div>')
     return f'''<section class="center p4c">
-      <header class="p4ban"><div class="p4k">{L["k"]}</div><h2>{a(L["url"], esc(L["h"]))}</h2>{('<p class="p4deck">'+esc(L["deck"])+'</p>') if L.get("deck") else ""}</header>
+      {"" if L.get("three") else f'<header class="p4ban"><div class="p4k">{L["k"]}</div><h2>{a(L["url"], esc(L["h"]))}</h2>' + (('<p class="p4deck">'+esc(L["deck"])+'</p>') if L.get("deck") else "") + '</header>'}
       {lead_block}
       <div class="p4hr"></div>
       <div class="p4r2">
         <article class="p4sec"><div class="p4k">{D["k"]}</div><h2>{a(D["url"], esc(D["h"]))}</h2>
-          <figure class="ill {"p4dimg" if D["art"].startswith("jpg:") else "p4aqi"}">{art(D["art"])}{(f'<figcaption>{esc(D["cap"])}</figcaption>') if D.get("cap") else ""}</figure><p class="copy">{D["copy"]} {arrow(D["url"])}</p>
-          <ul class="p4more">{more}</ul>{(f'<div class="p4lab">ALSO IN DELHI–NCR</div><ul class="p4ptr">{ptr}</ul>') if D["pointers"] else ""}</article>
+          <figure class="ill {"p4dimg" if (D["art"].startswith("jpg:") or D.get("wide_art")) else "p4aqi"}">{art(D["art"])}{(f'<figcaption>{esc(D["cap"])}</figcaption>') if D.get("cap") else ""}</figure><p class="copy">{D["copy"]} {arrow(D["url"])}</p>
+          <ul class="p4more">{more}</ul>{(f'<div class="p4lab">ALSO IN DELHI–NCR</div><ul class="p4ptr">{ptr}</ul>') if D["pointers"] else ""}{fill(D.get("fill", []))}</article>
         <article class="p4single"><div class="p4k">{S["k"]}</div><h2>{a(S["url"], esc(S["h"]))}</h2>
           <figure class="ill">{art(S["art"])}<figcaption>Graphic: Pringital News</figcaption></figure>
-          <p class="copy">{S["copy"]} {arrow(S["url"])}</p></article>
+          <p class="copy">{S["copy"]} {arrow(S["url"])}</p>{fill(S.get("fill", []))}</article>
       </div>
       <div class="p4hr"></div>
-      {feat}
+      {"" if E.get("feature_bottom") else feat}
       {"" if E.get("no_brief") else f'<div class="p4brief"><div class="p4lab p4bh">WORLD IN BRIEF</div>{duo}</div><div class="p4hr p4dbl"></div>'}
-      <article class="p4light"><figure class="ill">{art(H["art"])}</figure>
-        <div><div class="p4k">{H["k"]}</div><h2>{a(H["url"], esc(H["h"]))}</h2><p class="copy p4cols">{H["copy"]} {arrow(H["url"])}</p></div></article>
+      <article class="p4light"><div class="p4lfig"><figure class="ill">{art(H["art"])}<figcaption>Illustration: Pringital News</figcaption></figure>{fill(H.get("figfill", []))}</div>
+        <div><div class="p4k">{H["k"]}</div><h2>{a(H["url"], esc(H["h"]))}</h2><p class="copy p4cols">{H["copy"]} {arrow(H["url"])}</p></div>{('<div class="p4lrow">' + fill(H.get("fill", [])) + '</div>') if H.get("fill") else ""}</article>
+      {('<div class="p4hr"></div>' + feat.replace('<div class="p4hr"></div>', '')) if E.get("feature_bottom") else ""}
     </section>'''
 
 
@@ -393,6 +409,8 @@ html[data-mode="paper"] .main.p4 .wxt a{color:#1B3A7A}
 html[data-mode="paper"] .p4c .copy,html[data-mode="paper"] .p4c p,html[data-mode="paper"] .p4c li{color:#161616}
 .main.p4{--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--disp:"Playfair Display",Georgia,"Times New Roman",serif;--np:#1A1A1A;--nr:rgba(26,26,26,.28)}
 html[data-mode="paper"] .main.p4 .side li,html[data-mode="paper"] .main.p4 .side li a{font-family:var(--serif)}
+.side .si{display:block;font:400 9.6px/1.3 var(--serif,Georgia);color:#333;margin-top:2px}
+html[data-mode="web"] .side .si{font-size:12px;color:var(--muted)}
 html[data-mode="paper"] .main.p4 .side .sh,html[data-mode="paper"] .main.p4 .side h2{font-family:var(--disp)}
 html[data-mode="paper"] .p4c{display:flex;flex-direction:column;gap:0;color:var(--np);padding:0 2px}
 .p4c a{color:inherit;text-decoration:none}
@@ -420,6 +438,27 @@ html[data-mode="paper"] .p4c{display:flex;flex-direction:column;gap:0;color:var(
 .p4art svg{width:100%;height:auto;display:block}
 .p4wide{margin:0 0 6px}
 .p4wide img{border:1px solid rgba(26,26,26,.35)}
+.p4wide svg{width:100%;height:auto;display:block}
+.p4r3{display:grid;grid-template-columns:minmax(0,2.45fr) minmax(0,1fr);gap:12px;flex:none}
+.p4r3 > * + *{border-left:1px solid var(--nr);padding-left:12px}
+.p4lm{min-width:0}
+.p4lm .p4ban h2{font-size:27px}
+.p4lmi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:12px}
+.p4lmi > * + *{border-left:1px solid var(--nr);padding-left:12px}
+.p4l1 .copy{font-size:11.2px;line-height:1.4;text-align:left;hyphens:manual}
+.p4art3{margin:0;min-width:0}
+.p4art3 img{border:1px solid rgba(26,26,26,.3)}
+.p4rb .p4lab{margin-top:0}
+.p4rb{display:flex;flex-direction:column;justify-content:space-between}
+.p4rb .p4lab{flex:none}
+.p4bf{border-bottom:1px dotted var(--nr);padding:3px 0 4px}
+.p4bf:last-child{border-bottom:0}
+.p4bf h3{font-family:var(--disp);font-variant-numeric:lining-nums;font-size:12.4px;line-height:1.14;font-weight:800;margin:0 0 2px}
+.p4bf p{font-family:var(--serif);font-size:9.9px;line-height:1.32;margin:0;color:#222}
+.p4fill{border-top:1px solid var(--nr);margin-top:6px;padding-top:2px}
+.p4light > div + div .p4fill{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}
+.p4light .p4fill .p4bf{border-bottom:0}
+.main.p4 .p4c > :last-child{flex:1}
 .p4r1w{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:14px}
 .p4r1w .p4c3{columns:3;column-gap:14px;column-rule:1px solid var(--nr);font-size:11.2px;line-height:1.38}
 .p4alsow{border-top:0;margin-top:0;border-left:1px solid var(--nr);padding-left:12px}
@@ -431,6 +470,7 @@ html[data-mode="paper"] .p4c{display:flex;flex-direction:column;gap:0;color:var(
 .p4aqi svg{width:100%;height:auto;display:block}
 .p4dimg{margin:0 0 5px}
 .p4dimg img{border:1px solid rgba(26,26,26,.3)}
+.p4dimg svg{width:100%;height:auto;display:block}
 .p4single figure{margin:0 0 4px}
 .p4single figure svg{width:100%;height:auto;display:block}
 .p4ptr li{font-family:var(--serif);font-size:9.8px;line-height:1.3;padding:2px 0 2px 9px;position:relative}
@@ -446,7 +486,15 @@ html[data-mode="paper"] .p4c{display:flex;flex-direction:column;gap:0;color:var(
 .p4brief article + article{border-left:1px solid var(--nr);padding-left:12px}
 .p4brief h3{font-variant-numeric:lining-nums;font-family:var(--disp);font-size:13px;line-height:1.14;margin:0 0 3px;font-weight:800}
 .p4brief p{font-family:var(--serif);font-size:9.8px;line-height:1.3;margin:0;color:#333}
-.p4light{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:minmax(0,.5fr) minmax(0,1.5fr);gap:14px;align-items:start}
+.p4light{flex:1 1 auto;min-height:0;display:grid;row-gap:6px;align-content:start;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:14px;align-items:start}
+.p4lfig{min-width:0}
+.p4lrow{grid-column:1/-1;min-width:0}
+.p4light .p4lrow .p4fill{display:grid;border-top:1px solid var(--nr);padding-top:3px;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:14px;margin-top:0}
+.p4lrow .p4bf{border-bottom:0}
+.p4lrow .p4bf + .p4bf{border-left:1px solid var(--nr);padding-left:14px}
+.p4l1 .copy + .copy{margin-top:6px;text-indent:1em}
+.p4lfig .p4fill{display:block}
+.p4light > div.p4lfig + div{border-left:1px solid var(--nr);padding-left:14px}
 .p4light figure{margin:0}
 .p4light figure svg{width:100%;height:auto;display:block;border-radius:2px}
 .p4light h2{font-size:18px;line-height:1.1;margin-bottom:5px}
@@ -463,7 +511,7 @@ def web(E, dateline):
     def card(x, cls="wcard"):
         return (f'<article class="{cls}"><figure class="wfig">{art(x["art"])}</figure><div class="wtext"><span class="wkick">{x["k"]}</span>'
                 f'<h2>{a(x["url"], esc(x["h"]))}</h2><p>{x["copy"]}</p><a class="wmore" href="{esc(x["url"])}" target="_blank" rel="noopener">Read the full story<span class="arr" aria-hidden="true">↗</span></a></div></article>')
-    secs = [f'<section class="wsec"><h3 class="wsh"><span>{b["name"].title()}</span></h3><ul class="wlist">' + "".join(wl(h, u, k) for k, h, u in b["items"]) + '</ul></section>' for b in E["left"] + E["right"]]
+    secs = [f'<section class="wsec"><h3 class="wsh"><span>{b["name"].title()}</span></h3><ul class="wlist">' + "".join(wl(h, u, k) for k, h, u, *_ in b["items"]) + '</ul></section>' for b in E["left"] + E["right"]]
     secs.insert(1, '<section class="wsec"><h3 class="wsh"><span>Delhi–NCR</span></h3><ul class="wlist">' + "".join(wl2(h, t, u) for h, t, u in D["more"]) + "".join(wl(h, u) for h, u in D["pointers"]) + '</ul></section>')
     secs += [f'<section class="wsec"><h3 class="wsh"><span>{esc(b["sec"])}</span></h3><ul class="wlist">' + "".join(wl2(h, t, u) for h, t, u in b["items"]) + '</ul></section>' for b in E["band"]]
     depth = "".join(f'<article class="wdep"><h3><a href="{esc(u)}" target="_blank" rel="noopener">{esc(h)}<span class="arr" aria-hidden="true">↗</span></a></h3><p>{esc(t)}</p></article>' for h, t, u in E["duo"])
@@ -539,6 +587,7 @@ def build(E, tpl, tdate):
     tail = tpl[i_script:]
     page = head + top + paper_main(E) + "\n\n  " + footer + web(E, long_new) + "\n" + tail
     page = page.replace(long_old, long_new).replace(tdate, E["date"])
+    page = page.replace("Pringital News · Page 1 · pringital.com", "Pringital News · pringital.com")
     page = page.replace(f'{t.day}%20{t:%B}%20{t.year}', f'{d.day}%20{d:%B}%20{d.year}')
     page = page.replace(f'{t:%A}%2C%20{t.day}', f'{d:%A}%2C%20{d.day}')
     page = page.replace(f'{t.day}-{t:%b}-{t.year}', f'{d.day}-{d:%b}-{d.year}')

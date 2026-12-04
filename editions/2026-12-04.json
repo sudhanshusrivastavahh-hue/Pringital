@@ -1,0 +1,341 @@
+{
+ "layout": "classic",
+ "center": "print4",
+ "no_brief": true,
+ "date": "2026-12-04",
+ "dateline": "Friday, 4 December 2026",
+ "archive_h": "Mehndi Joins UNESCO’s Living Heritage List",
+ "archive_also": "RBI rate decision at 10 am; India Biennale opens at Purana Qila; Delhi AQI 310.",
+ "weather": [
+  [
+   "World",
+   "https://www.timeanddate.com/weather/"
+  ],
+  [
+   "Delhi",
+   "https://mausam.imd.gov.in/"
+  ],
+  [
+   "London",
+   "https://www.metoffice.gov.uk/"
+  ],
+  [
+   "New York",
+   "https://www.weather.gov/okx/"
+  ],
+  [
+   "Tokyo",
+   "https://www.jma.go.jp/jma/indexe.html"
+  ],
+  [
+   "Dubai",
+   "https://www.ncm.gov.ae/"
+  ],
+  [
+   "Sydney",
+   "http://www.bom.gov.au/nsw/forecasts/sydney.shtml"
+  ]
+ ],
+ "left": [
+  {
+   "name": "NATION",
+   "items": [
+    [
+     "Andhra",
+     "PM in Tirupati for police chiefs’ meet",
+     "https://www.thehansindia.com/news/cities/tirupathi/pm-modis-3-day-tirupati-visit-from-december-4-1147093",
+     "DGP–IGP conference at IISER on 5–6 December."
+    ],
+    [
+     "Parliament",
+     "Owaisi seeks removal of Shah’s remark",
+     "https://indianopinion.org/amit-shahs-kathmulla-remark-draws-criticism-in-parliament/",
+     "AIMIM chief wants Amit Shah’s ‘Kathmulla’ remark struck off the record."
+    ],
+    [
+     "Punjab",
+     "AAP suspends MP Kang over vote",
+     "https://indianopinion.org/aap-suspends-malvinder-kang-after-delimitation-bill-vote/",
+     "Kang had said Punjab’s Lok Sabha seats could rise from 13 to 20."
+    ],
+    [
+     "Election",
+     "ECI denies RTI on 14 disagreements",
+     "https://indianopinion.org/eci-denies-rti-access-to-records-of-14-commissioner-disagreements/",
+     "Commission refuses access to records of dissent among its members."
+    ],
+    [
+     "Courts",
+     "HC: open forces posts to women",
+     "https://indianopinion.org/delhi-high-court-says-gender-based-armed-forces-vacancies-discriminatory/",
+     "Gender-based vacancies held discriminatory."
+    ],
+    [
+     "Bihar",
+     "Three RLM MLAs break away",
+     "https://indianopinion.org/three-rlm-mlas-break-away-from-upendra-kushwaha/",
+     "Split hits Upendra Kushwaha’s Rashtriya Lok Morcha."
+    ],
+    [
+     "Tamil Nadu",
+     "CM Vijay visits Vaiko in hospital",
+     "https://indianopinion.org/tamil-nadu-chief-minister-vijay-visits-vaiko-in-hospital/",
+     "Chief Minister calls on the MDMK leader."
+    ],
+    [
+     "Bengal",
+     "Fire guts 20 homes in Howrah",
+     "https://indianopinion.org/fire-destroys-around-20-homes-in-howrahs-indira-colony/",
+     "Blaze sweeps through Indira Colony."
+    ]
+   ]
+  },
+  {
+   "name": "BUSINESS",
+   "items": [
+    [
+     "RBI",
+     "Decision at 10 am; hike expected",
+     "https://www.kotakneo.com/news/regulations/rbi-monetary-policy-meeting-december-2-4-2026-repo-rate-decision-date-time-and-hike-expectations/",
+     "Repo rate may rise 25 bps to 5.75%."
+    ],
+    [
+     "Trade",
+     "GTRI: US deal may hurt exporters",
+     "https://indianopinion.org/gtri-warns-us-trade-deal-could-disadvantage-indian-exporters/",
+     "A shirt still faces a 36.7% combined duty."
+    ],
+    [
+     "Autos",
+     "Kawasaki KLE500 S at ₹6.70 lakh",
+     "https://indianopinion.org/kawasaki-launches-kle500-s-in-india-at-rs-6-70-lakh/",
+     "Dual-sport motorcycle launched in India."
+    ],
+    [
+     "Data law",
+     "Consent manager registration opens",
+     "https://indianopinion.org/india-opens-consent-manager-registration-under-data-protection-law/",
+     "Firms can now register under the data protection law."
+    ],
+    [
+     "Defence",
+     "Tata–Lockheed marks 15 years",
+     "https://indianopinion.org/tata-lockheed-venture-marks-15-years-delivers-268-c-130j-tails/",
+     "Joint venture has delivered 268 C-130J tails."
+    ]
+   ]
+  },
+  {
+   "name": "MORE INDIA",
+   "items": [
+    [
+     "Jobs",
+     "APPSC: 503 engineer posts",
+     "https://indianopinion.org/appsc-announces-503-assistant-executive-engineer-vacancies/",
+     "Assistant executive engineer vacancies notified."
+    ],
+    [
+     "Ahmedabad",
+     "15-minute blackout drill tonight",
+     "https://indianopinion.org/ahmedabad-cantonment-area-to-hold-15-minute-blackout-drill/",
+     "Ahmedabad cantonment area to hold the exercise."
+    ],
+    [
+     "Delhi",
+     "Bihar heist accused arrested",
+     "https://indianopinion.org/delhi-police-arrest-accused-in-bihars-rs-40-crore-jewellery-heist/",
+     "Delhi Police hold suspect in ₹40 crore jewellery theft."
+    ]
+   ]
+  }
+ ],
+ "right": [
+  {
+   "name": "WORLD",
+   "items": [
+    [
+     "Nvidia",
+     "Huang: firm broke no laws",
+     "https://gvwire.com/2026/12/01/jensen-huang-tells-lawmakers-nvidia-broke-no-laws/",
+     "Nvidia chief Jensen Huang told a Senate panel the company broke no laws, and that Megaspeed did not divert chips to China ‘to the best of my knowledge’."
+    ],
+    [
+     "Climate",
+     "El Niño set to peak this month",
+     "https://www.downtoearth.org.in/amp/story/climate-change/super-el-ni%C3%B1o-set-to-peak-in-december-with-impacts-expected-well-into-2027",
+     "The WMO says the event could be among the strongest since 1950 and is near-certain to last until February 2027."
+    ],
+    [
+     "California",
+     "Storm floods LA region",
+     "https://www.inquirer.com/news/nation-world/los-angeles-southern-california-extreme-rain-floods-mudslides-evacuations-20261201.html",
+     "Heavy rain brought flash floods, water rescues and evacuations; parts of Ventura County got over 7 inches in a day."
+    ],
+    [
+     "Saudi",
+     "Houthi missiles at Riyadh intercepted",
+     "https://saudigazette.com.sa/article/666656/saudi-arabia/saudi-air-defenses-intercept-houthi-cruise-missiles-drones-fired-toward-riyadh-eastern-regions",
+     "Saudi air defences downed cruise missiles and drones fired towards Riyadh and the Eastern Province."
+    ],
+    [
+     "Crypto",
+     "Bitcoin slump deepens",
+     "https://fxstreet.com/cryptocurrencies/news/bitcoin-crashes-25-gold-posts-third-monthly-loss-as-markets-brace-for-december-fed-showdown-202611301948",
+     "Bitcoin fell 25% in November and gold posted a third monthly loss as markets brace for the Fed’s December meeting."
+    ]
+   ]
+  },
+  {
+   "name": "SCREEN & MUSIC",
+   "items": [
+    [
+     "Vetrimaaran",
+     "Announces Rajan Vagaiyaraa",
+     "https://indianopinion.org/vetrimaaran-announces-rajan-vagaiyaraa-with-ken-karunaas/",
+     "Director Vetrimaaran’s new film, Rajan Vagaiyaraa, stars Ken Karunaas."
+    ],
+    [
+     "Kangana",
+     "Agra court dismisses complaint",
+     "https://indianopinion.org/agra-court-dismisses-defamation-complaint-against-kangana-ranaut/",
+     "An Agra court has thrown out a defamation complaint against actor and MP Kangana Ranaut."
+    ]
+   ]
+  },
+  {
+   "name": "SPORT",
+   "items": [
+    [
+     "Cricket",
+     "India A women beat England A by 94",
+     "https://indianopinion.org/india-a-beat-england-a-by-94-runs-to-win-series/",
+     "India A women won by 94 runs to seal the series against England A."
+    ],
+    [
+     "Mandhana",
+     "World Cup win drew girls to the game",
+     "https://indianopinion.org/mandhana-says-2025-world-cup-boosted-girls-cricket-participation/",
+     "Smriti Mandhana says the 2025 World Cup triumph has boosted cricket participation among girls."
+    ],
+    [
+     "ISL",
+     "East Bengal host Punjab FC tonight",
+     "https://indianopinion.org/punjab-fc-seek-top-four-return-against-east-bengal/",
+     "Punjab FC visit East Bengal in the ISL, seeking a return to the top four."
+    ],
+    [
+     "ISL",
+     "Unbeaten Bengaluru FC face Odisha",
+     "https://indianopinion.org/unbeaten-bengaluru-fc-face-struggling-odisha-fc-in-isl/",
+     "League leaders Bengaluru FC take on a struggling Odisha FC."
+    ],
+    [
+     "WPL",
+     "2027 tickets from ₹99",
+     "https://indianopinion.org/wpl-2027-tickets-open-online-from-rs-99/",
+     "Tickets for WPL 2027 are on sale online, starting at ₹99."
+    ],
+    [
+     "Bindra",
+     "Warns of fake reports and scams",
+     "https://indianopinion.org/abhinav-bindra-denies-fake-attack-reports-warns-of-investment-scams/",
+     "Olympic champion Abhinav Bindra denies fake reports of an attack and warns fans of investment scams."
+    ]
+   ]
+  }
+ ],
+ "lead": {
+  "k": "Lead · Heritage · UNESCO",
+  "h": "Mehndi Joins UNESCO’s World Heritage List",
+  "cap": "Graphic: Pringital News",
+  "art": "jpg:mehndi-unesco-2026-12-04|Graphic: Mehndi, a living heritage. A hennaed hand beside panels on UNESCO recognition, India joining the listing in 2026, and henna as a shared tradition",
+  "copy": "<span class=\"dl\">XIAMEN:</span> India’s mehndi traditions are now part of humanity’s shared heritage. UNESCO’s committee, at its 21st session in Xiamen, China, has added India to the multinational listing ‘Henna: rituals, aesthetic and social practices’. First inscribed in 2024 by 16 Arab countries, it is now a 17-nation listing, and India is its only South Asian member.</p><p class=\"copy\">The entry takes India’s own tally of intangible heritage elements to 17, after Deepavali became the 16th last December. Others include Yoga, the Kumbh Mela, Durga Puja and Garba. From weddings to Eid and Karva Chauth, henna marks life’s joys and is passed from generation to generation.",
+  "url": "https://tmv.in/article/indias-mehendi-traditions-get-unesco-recognition-join-list-of-17-intangible-cultural-heritage-elements",
+  "latest": [],
+  "three": true,
+  "briefs": [
+   [
+    "Chinese cuisine also makes the list",
+    "Same session inscribed Chinese cuisine; China now has 46 elements, the most of any country.",
+    "https://www.globaltimes.cn/page/202612/1375410.shtml"
+   ],
+   [
+    "64 nominations, 82 countries",
+    "The Xiamen session, running from 30 November to 5 December, is examining 64 nominations submitted by 82 countries.",
+    "https://en.people.cn/n3/2026/1201/c90000-20524678.html"
+   ],
+   [
+    "Six African nations share henna",
+    "Six of the 17 nations in the listing are in Africa; the others are in the Arab world and South Asia.",
+    "https://www.ecofinagency.com/news-culture/0312-61460-six-african-countries-among-17-recognized-in-unesco-henna-heritage-listing"
+   ],
+   [
+    "Last year: Deepavali",
+    "Inscribed at the Red Fort session in December 2025, the festival became India’s 16th element.",
+    "https://www.storyboard18.com/digital/deepavali-enters-unescos-intangible-cultural-heritage-list-becomes-indias-16th-global-cultural-inscription-85646.htm"
+   ],
+   [
+    "‘Not an end in itself’",
+    "UNESCO chief Khaled El-Enany told the session inscription is not the final goal.",
+    "https://www.chinadailyhk.com/article/643491"
+   ]
+  ],
+  "fill": []
+ },
+ "single": {
+  "k": "Economy · 10 am today",
+  "h": "RBI Rate Decision Today; Hike to 5.75% Expected",
+  "art": "svg:rbi",
+  "copy": "<span class=\"dl\">MUMBAI:</span> Governor Sanjay Malhotra announces the policy decision at 10 am. Most economists expect a 25 basis point rise in the repo rate to 5.75%, a second straight increase.",
+  "url": "https://upstox.com/news/market-news/economy/rbi-mpc-meeting-live-updates-governor-sanjay-malhotra-speech-address-highlights-repo-rate-december-4-2026/liveblog-204453/",
+  "fill": []
+ },
+ "second": {
+  "k": "Delhi–NCR",
+  "h": "Foggy Friday: Delhi’s Air ‘Very Poor’ at 310",
+  "art": "svg:aqi310",
+  "copy": "<span class=\"dl\">NEW DELHI:</span> Delhi woke to a foggy, chilly Friday with the overall AQI at 310, in the ‘very poor’ category. Temperatures range from 9°C to 24°C, and no immediate relief is expected, though light rain is possible this weekend.",
+  "url": "https://news24online.com/india/delhi-aqi-today-air-quality-remains-very-poor-at-310-no-immediate-relief-expected-check-imd-weather-forecast/959509",
+  "more": [],
+  "pointers": [],
+  "wide_art": true,
+  "cap": "Graphic: Pringital News",
+  "fill": []
+ },
+ "feature": {
+  "k": "Parliament · Women’s Quota",
+  "h": "Passed by Parliament. What Happens Next?",
+  "art": "svg:ratify",
+  "copy": "<span class=\"dl\">NEW DELHI:</span> With both Houses having passed the Constitution (132nd Amendment) Bill, at least 14 of the 28 state legislatures must now ratify it. It then goes to President Droupadi Murmu for assent, after which the Centre must set up a Delimitation Commission to redraw constituencies. The government aims to bring in the one-third quota for women in the 2029 Lok Sabha election, but that is a target, not a guaranteed timeline. In Tirupati today, the Andhra Pradesh government plans a ‘Nari Shakti – Harathi’ reception for the Prime Minister to mark the law.",
+  "url": "https://thelogicalindian.com/rajya-sabha-passes-delimitation-bill-136086/"
+ },
+ "duo": [],
+ "band": [],
+ "human_zone": "Lighter side",
+ "human": {
+  "k": "Lighter Side · Art",
+  "h": "Delhi’s Monuments Turn Into a 108-Day Art Gallery",
+  "art": "svg:biennale",
+  "copy": "<span class=\"dl\">NEW DELHI:</span> Pack your curiosity. The India Biennale ’26 opens today and runs until 21 March, with art at 23 venues. Purana Qila is the hub, and some of its cells open for the first time in centuries. The theme: ‘Tat Tvam Asi’.",
+  "url": "https://homegrown.co.in/homegrown-explore/from-purana-qila-to-the-red-fort-india-biennale-26-takes-over-delhi-with-workshops-exhibitions-more",
+  "fill": [
+   [
+    "Qawwali meets the orchestra",
+    "New project debuts in Bengaluru on 6 December.",
+    "https://indianopinion.org/orchestral-qawwali-project-to-debut-in-bengaluru-on-6-december/"
+   ],
+   [
+    "Naga Chef Season 13 opens",
+    "Cooks compete at the Hornbill Festival in Kohima.",
+    "https://indianopinion.org/naga-chef-season-13-opens-at-hornbill-festival/"
+   ],
+   [
+    "Handshake Concert in Kohima",
+    "Local and international artists share one stage at Hornbill.",
+    "https://indianopinion.org/handshake-concert-brings-local-and-international-artists-to-kohima/"
+   ]
+  ],
+  "figfill": []
+ },
+ "feature_bottom": true
+}

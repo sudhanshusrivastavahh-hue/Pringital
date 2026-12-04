@@ -55,6 +55,8 @@ function serve() {
           const h = a.getAttribute('href');
           if (h.startsWith('/') || !/^[a-z]+:/i.test(h)) a.href = new URL(h, SITE + location.pathname).href;
         });
+        // Bulletin links open the live front page and start playing at once (listen.js reads #listen).
+        pg.querySelectorAll('a[href$="/bulletin/"]').forEach(a => { a.href = SITE + location.pathname + '#listen'; });
         pg.querySelectorAll('img[loading="lazy"]').forEach(i => i.loading = 'eager');
         await Promise.all([...pg.querySelectorAll('img')].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; })));
         await document.fonts.ready;
