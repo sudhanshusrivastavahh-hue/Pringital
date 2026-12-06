@@ -1,0 +1,343 @@
+{
+ "layout": "classic",
+ "center": "print4",
+ "no_brief": true,
+ "date": "2026-12-06",
+ "dateline": "Sunday, 6 December 2026",
+ "archive_h": "Crorepatis on the Streets of Kanpur",
+ "archive_also": "Special report: 256 ‘small’ traders, ₹375 crore of property; the UPI tax net; how big is India’s street economy?",
+ "weather": [
+  [
+   "World",
+   "https://www.timeanddate.com/weather/"
+  ],
+  [
+   "Delhi",
+   "https://mausam.imd.gov.in/"
+  ],
+  [
+   "London",
+   "https://www.metoffice.gov.uk/"
+  ],
+  [
+   "New York",
+   "https://www.weather.gov/okx/"
+  ],
+  [
+   "Tokyo",
+   "https://www.jma.go.jp/jma/indexe.html"
+  ],
+  [
+   "Dubai",
+   "https://www.ncm.gov.ae/"
+  ],
+  [
+   "Sydney",
+   "http://www.bom.gov.au/nsw/forecasts/sydney.shtml"
+  ]
+ ],
+ "left": [
+  {
+   "name": "THE PROBE",
+   "items": [
+    [
+     "Kanpur",
+     "256 vendors turn out to be crorepatis",
+     "https://ca.news.yahoo.com/256-kanpur-paan-sellers-rag-pickers-turn-out-to-be-millionaires-in-it-probe-113159526.html",
+     "Snack sellers, rag-pickers flagged."
+    ],
+    [
+     "Probe",
+     "Paan, chaat sellers dodged tax and GST",
+     "https://www.latestly.com/india/news/kanpur-over-250-paan-and-chaat-sellers-small-vendors-rag-pickers-turn-millionaires-by-evading-income-tax-and-gst-reveals-it-probe-2670501.html",
+     "Fortunes kept off the books."
+    ],
+    [
+     "Property",
+     "₹375 crore bought in four years",
+     "https://kalingatv.com/offbeat/256-small-shopkeepers-paan-sellers-and-rag-pickers-found-to-be-crorepatis-in-kanpur/",
+     "In the city’s costliest areas."
+    ],
+    [
+     "Farmland",
+     "650 bighas across rural Kanpur",
+     "https://curlytales.com/256-street-food-sellers-small-grocery-merchants-in-kanpur-found-to-be-millionaires",
+     "From Bithoor to Farrukhabad."
+    ],
+    [
+     "Mall Road",
+     "Snack seller pays ₹1.25 lakh for carts",
+     "https://www.scoopwhoop.com/entertainment/hundreds-of-street-hawkers-and-chaat-sellers-in-kanpur-found-to-be-secret-millionaires/",
+     "Monthly rent on Mall Road."
+    ],
+    [
+     "PAN",
+     "One PAN entry gave them away",
+     "https://www.storypick.com/?p=454589",
+     "Their own PAN on a document."
+    ],
+    [
+     "Benami",
+     "Deeds bought in relatives’ names",
+     "https://etvbharat.com/english/national/state/uttar-pradesh/over-250-street-vendors-rag-pickers-turn-out-to-be-millionaires-in-up/na20210720183949320",
+     "Siblings and uncles on paper."
+    ],
+    [
+     "Grocers",
+     "65 chemists, grocers off GST rolls",
+     "https://www.dhakatribune.com/business/253181/street-vendors-vegetable-sellers-the-secret",
+     "Never registered at all."
+    ],
+    [
+     "Scrap",
+     "Bekonganj dealer’s ₹10-crore buys",
+     "https://www.buzinessbytes.com/business/kanpur-small-pan-samosa-vendor-become-millionaires-by/",
+     "Three homes in just two years."
+    ]
+   ]
+  },
+  {
+   "name": "KANPUR’S CASH FILES",
+   "items": [
+    [
+     "Pan masala",
+     "How a shipment led to a mega haul",
+     "https://www.pressreader.com/india/hindustan-times-st-mumbai/20211230/281621013668999",
+     "Pan masala trail to a perfumer."
+    ],
+    [
+     "GST racket",
+     "₹250 crore routed through poor people’s IDs",
+     "https://dailypioneer.com/news/gst-fraud-racket-busted-in-kanpur-rs-250-cr-transactions-detected-2-held",
+     "Stolen IDs, fake firms."
+    ],
+    [
+     "Fruit seller",
+     "Named as owner in ₹83 crore GST fraud",
+     "https://studycafe.in/disabled-fruit-seller-shocked-after-learning-a-firm-was-registered-in-his-name-in-suspected-rs-83-crore-gst-fraud-427039.html",
+     "A fruit seller’s ID misused."
+    ],
+    [
+     "Registry",
+     "PAN misuse in 1,000 property deals",
+     "https://the420.in/?p=65019",
+     "I-T survey of a registry office."
+    ],
+    [
+     "2023",
+     "Rickshaw-pullers’ accounts used in fraud",
+     "https://www.india.com/news/india/taxmen-uncover-rs-250-cr-gst-fraud-in-ups-kanpur-transactions-done-from-accounts-of-rickshaw-pullers-scrap-pickers-6114765/",
+     "2023 case worth crores."
+    ]
+   ]
+  },
+  {
+   "name": "THE KACHORI CASE",
+   "items": [
+    [
+     "Aligarh",
+     "₹60-lakh turnover stuns taxmen",
+     "https://www.business-standard.com/amp/article/news-ani/rs-60-lakh-annual-turnover-of-this-kachorivala-in-up-stuns-tax-police-119062501035_1.html",
+     "Aligarh roadside shop, 2019."
+    ],
+    [
+     "Recce",
+     "Officials counted customers for days",
+     "https://www.deccanherald.com/india/ups-millionaire-kachori-seller-gets-tax-notice-742656.html",
+     "Watching from a shop nearby."
+    ],
+    [
+     "The rule",
+     "GST needed above ₹40 lakh",
+     "https://www.greaterkashmir.com/?p=112891",
+     "Prepared food taxed at 5%."
+    ]
+   ]
+  }
+ ],
+ "right": [
+  {
+   "name": "THE UPI TAX NET",
+   "items": [
+    [
+     "Bengaluru",
+     "‘UPI not accepted’ signs go up",
+     "https://www.thenewsminute.com/karnataka/karnataka-how-a-vegetable-vendors-gst-notice-triggered-a-statewide-upi-boycott",
+     "Karnataka traders switch to cash."
+    ],
+    [
+     "Notices",
+     "14,000 traders served",
+     "https://www.freepressjournal.in/india/karnataka-news-bengaluru-street-vendors-shun-upi-after-gst-notices-for-transactions-over-40-lakh",
+     "For UPI receipts above ₹40 lakh a year."
+    ],
+    [
+     "Unregistered",
+     "7,000 small vendors get notices",
+     "https://www.deccanherald.com/india/karnataka/gst-notices-sent-to-7-000-unregistered-vendors-across-karnataka-3659999",
+     "Even milk and vegetable sellers."
+    ],
+    [
+     "Strike",
+     "Traders protest UPI-based demands",
+     "https://www.deccanchronicle.com/amp/southern-states/karnataka/traders-protest-gst-notices-based-on-upi-data-tax-official-says-action-within-law-1893213",
+     "Official says action is within law."
+    ],
+    [
+     "Relief",
+     "Vendors seek withdrawal of notices",
+     "https://www.business-standard.com/india-news/karnataka-upi-gst-notices-vendors-demand-relief-turn-to-cash-125072300585_1.html",
+     "Associations want state to step in."
+    ],
+    [
+     "Explainer",
+     "What UPI really tells the taxman",
+     "https://www.businesstoday.in/latest/economy/story/karnataka-gst-crackdown-explained-what-upi-really-reveals-and-why-cash-only-wont-help-485205-2025-07-18",
+     "Why going cash-only won’t help."
+    ],
+    [
+     "Clarified",
+     "Tax department explains notices",
+     "https://taxguru.in/?p=974507",
+     "Snacks taxable; bread is not."
+    ],
+    [
+     "Tamil Nadu",
+     "Pani puri seller’s GST notice",
+     "https://www.freepressjournal.in/amp/india/tamil-nadu-pani-puri-vendor-gets-gst-notice-after-receiving-over-40-lakh-in-online-payments-in-a-year",
+     "₹40 lakh+ in online payments."
+    ]
+   ]
+  },
+  {
+   "name": "HELP FOR HAWKERS",
+   "items": [
+    [
+     "SVANidhi",
+     "Vendor loans extended to 2030",
+     "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-restructuring-extension-of-lending-period-beyond-31-12-2024-of-pm-street-vendors-atmanirbhar-nidhi-pm-svanidhi-scheme/",
+     "₹7,332 crore outlay approved."
+    ],
+    [
+     "Loans",
+     "71.57 lakh took a first loan",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=2225510",
+     "Up to January 2026."
+    ],
+    [
+     "Digital",
+     "Cashback for going cashless",
+     "https://www.business-standard.com/india-news/pm-svanidhi-scheme-restructured-extended-to-benefit-11-million-vendors-125082700613_1.html",
+     "Up to ₹1,600 on digital sales."
+    ],
+    [
+     "Minister",
+     "‘Vendors are not encroachers’",
+     "https://pib.gov.in/PressReleasePage.aspx?PRID=1844213",
+     "Minister hails them as self-employed."
+    ],
+    [
+     "Srinagar",
+     "UPI yes, own bank account no",
+     "https://thewire.in/economy/why-digital-inclusion-has-not-helped-srinagars-street-vendors",
+     "Srinagar study finds a gap."
+    ]
+   ]
+  },
+  {
+   "name": "STREET LAW",
+   "items": [
+    [
+     "Act 2014",
+     "Vending plans in few towns",
+     "https://wiego.org/?p=26678",
+     "1,169 of 4,372 towns, 2021 panel."
+    ],
+    [
+     "Panel",
+     "States yet to survey vendors",
+     "https://www.deccanherald.com/india/7-yrs-since-street-vendors-act-several-states-yet-to-carry-out-vendor-surveys-says-parliamentary-panel-1017003.html",
+     "Seven years after the Act."
+    ],
+    [
+     "Committees",
+     "What a vending committee must do",
+     "https://prsindia.org/policy/report-summaries/implementation-of-street-vendors-protection-of-livelihood-and-regulation-of-street-vending-act-2014",
+     "Identify vendors, issue certificates."
+    ],
+    [
+     "Kolkata",
+     "59,000 counted, up to 3 lakh on streets",
+     "https://blogs.isb.edu/bhartiinstitute/2025/06/30/legal-rights-pavement-fights-why-kolkatas-street-vendors-remain-invisible-in-urban-policy/",
+     "Kolkata’s official undercount."
+    ],
+    [
+     "Nagpur",
+     "₹3,000 crore trade, no vending zone",
+     "https://www.thehitavada.com/Encyc/2026/5/24/the-great-informal-economy-hawkers-generate-rs-3000-cr-annual-turnover-yet-not-one-operational-vending-zone-ex.html",
+     "Nagpur’s 80,000 hawkers."
+    ]
+   ]
+  }
+ ],
+ "lead": {
+  "k": "Special Report · I-T probe unmasks 256 ‘small’ traders",
+  "h": "Crorepatis on the Streets of Kanpur: Thela by Day, Tycoon by Deed",
+  "cap": "Graphic: Pringital News",
+  "art": "jpg:kanpur-a-2026-12-06|Graphic: Big data software matched GST registrations, property records and financial data to flag 256 small-scale vendors. Assets uncovered 2017–2021: ₹375 crore in properties, 650 bighas of farmland.",
+  "copy": "<span class=\"dl\">KANPUR:</span> In Bekonganj’s narrow lanes, a scrap dealer looks like any other kabaadi. Tax officers found he had bought three properties worth more than ₹10 crore in just two years. He is one of 256 ‘small’ traders whom a joint Income Tax and GST probe has unmasked as crorepatis. Together they bought property worth about ₹375 crore in four years, in the city’s priciest pockets — Swaroop Nagar, Aryanagar, Birhana Road, Hulaganj, Gumti and Pirod — and nearly 650 bighas of farmland from Bithoor to Farrukhabad. Not one of them, officials say, paid income tax.",
+  "url": "https://www.latestly.com/india/news/kanpur-over-250-paan-and-chaat-sellers-small-vendors-rag-pickers-turn-millionaires-by-evading-income-tax-and-gst-reveals-it-probe-2670501.html",
+  "wide": true,
+  "latest": [
+   [
+    "65 grocers, chemists off GST rolls",
+    "At least 65 had never registered for GST.",
+    "https://www.dhakatribune.com/business/253181/street-vendors-vegetable-sellers-the-secret"
+   ],
+   [
+    "Owners called in for questioning",
+    "All 256 have been questioned.",
+    "https://kalingatv.com/offbeat/256-small-shopkeepers-paan-sellers-and-rag-pickers-found-to-be-crorepatis-in-kanpur/"
+   ]
+  ]
+ },
+ "second": {
+  "k": "The Notable Cases",
+  "h": "Paan, Khasta and Kabaadi Crores",
+  "art": "jpg:kanpur-b-2026-12-06|Graphic: Notable individual cases — paan shop owners, a Mall Road khasta seller and scrap dealers",
+  "copy": "<span class=\"dl\">KANPUR:</span> Five paan-shop owners in Aryanagar, Swaroop Nagar and Birhana Road bought ₹5 crore of property in the Covid years. A Mall Road snack seller pays ₹1.25 lakh a month in rent for his carts, and chaat sellers have put big sums into real estate.",
+  "url": "https://www.buzinessbytes.com/business/kanpur-small-pan-samosa-vendor-become-millionaires-by/",
+  "more": [],
+  "pointers": [],
+  "cap": "Graphic: Pringital News"
+ },
+ "single": {
+  "k": "How They Were Caught",
+  "h": "Undone by Their Own PAN",
+  "art": "jpg:kanpur-c-2026-12-06|Graphic: How they were caught — modest lifestyles, cash in cooperative banks, properties in relatives’ names, but their own PAN on at least one transaction let I-T software trace the trail",
+  "copy": "<span class=\"dl\">KANPUR:</span> Most lived modestly, put property in relatives’ names and banked with small co-operative lenders to stay under the radar. Their undoing: their own PAN numbers on government documents. Once I-T software matched those with property and bank records, the trail led to 256 names.",
+  "url": "https://www.storypick.com/?p=454589",
+  "fill": []
+ },
+ "duo": [],
+ "band": [],
+ "human_zone": "Lighter side",
+ "human": {
+  "k": "Lighter Side · Kanpur’s New Money",
+  "h": "Paan Heirs Swap Frugality for Porsches",
+  "art": "svg:kanpur-porsche",
+  "copy": "<span class=\"dl\">KANPUR:</span> If the street hides its millions, Kanpur’s paan masala heirs flaunt theirs. One luxury dealer says he has sold about a dozen Porsches a year since 2016; a businessman’s latest buy was a ₹43-lakh Rolex, and Swaroop Nagar flats now top ₹4 crore.",
+  "url": "https://theprint.in/ground-reports/kanpurs-next-gen-paan-tycoons-ditching-frugality-they-are-flaunting-prada-porsches-parties/2180696",
+  "fill": [],
+  "figfill": []
+ },
+ "feature": {
+  "k": "The Bigger Picture · Street Economy",
+  "h": "Crores of Carts, One Giant Engine of India’s Economy",
+  "art": "svg:kanpur-network",
+  "copy": "<span class=\"dl\">NEW DELHI:</span> Kanpur’s 256 hid inside an enormous network. The Street Vendors Act assumes vendors are 2.5% of the urban population — about 3.12 crore people on 2011 census numbers — and one hawkers’ federation puts the figure at 4 crore. Vending provides 14% of non-farm urban informal jobs, and most low-income city households buy daily food and goods from carts. Nagpur’s 80,000 vendors alone turn over about ₹3,000 crore a year. No official figure captures the sector’s share of GDP, as most of it goes unrecorded. PM SVANidhi has lent over ₹17,800 crore to about 76 lakh vendors and put 55 lakh on digital payments, giving many their first credit history. Vending zones, ID cards and recorded sales could turn this invisible engine into measured growth and a wider tax base.",
+  "url": "https://www.deccanherald.com/india/evicted-neglected-omitted-the-story-of-street-vendors-1129409.html"
+ },
+ "feature_bottom": true,
+ "no_human": true
+}

@@ -1,0 +1,11 @@
+<svg viewBox="0 40 400 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: a red sports car beside a giant green paan leaf under the Kanpur night sky">
+<rect width="400" height="300" fill="#1B3A7A"/><circle cx="320" cy="64" r="34" fill="#F3C969"/><circle cx="334" cy="56" r="30" fill="#1B3A7A"/>
+<g fill="#fff" opacity=".7"><circle cx="40" cy="40" r="2"/><circle cx="110" cy="24" r="1.6"/><circle cx="200" cy="50" r="2"/><circle cx="250" cy="20" r="1.4"/></g>
+<rect y="230" width="400" height="70" fill="#0E2350"/>
+<path d="M70 210 C40 150 70 90 130 70 C150 120 150 180 104 222 Z" fill="#5E8C6A"/><path d="M130 70 C118 130 110 180 104 222" stroke="#9CC9A6" stroke-width="3" fill="none"/>
+<path d="M150 236 l18-30 q8-12 30-14 l70-2 q22 0 40 14 l28 18 q18 4 20 14 v10 h-206z" fill="#D2232A"/>
+<path d="M190 206 q6-10 20-10 h50 q12 0 22 10z" fill="#BFD2F0"/>
+<circle cx="190" cy="242" r="16" fill="#1A1A1A"/><circle cx="190" cy="242" r="6" fill="#BFC6D3"/><circle cx="300" cy="242" r="16" fill="#1A1A1A"/><circle cx="300" cy="242" r="6" fill="#BFC6D3"/>
+<rect x="318" y="226" width="12" height="6" rx="2" fill="#F3C969"/>
+<text x="200" y="285" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-weight="800" font-size="12" fill="#F3C969" letter-spacing="1">FROM PAAN LEAF TO PORSCHE</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg viewBox="0 0 300 330" role="img" aria-label="Graphic: a network of street carts across a city grid, with figures: about 3.12 crore vendors by the Act's norm, Nagpur vendors turning over about ₹3,000 crore a year, and 55 lakh vendors now on digital payments">
+<rect width="300" height="330" fill="#0E2350"/>
+<g stroke="#25539E" stroke-width="1.2"><path d="M0 30h300M0 75h300M0 120h300M50 0v150M150 0v150M250 0v150"/></g>
+<g stroke="#F3C969" stroke-width="2.5" opacity=".85" fill="none"><path d="M50 30L150 75L250 30L250 120L150 120L50 120Z M50 30L50 120 M150 75L150 120 M150 75L250 120"/></g>
+<g fill="#D2232A" stroke="#fff" stroke-width="2"><circle cx="50" cy="30" r="8"/><circle cx="150" cy="75" r="10"/><circle cx="250" cy="30" r="8"/><circle cx="250" cy="120" r="8"/><circle cx="150" cy="120" r="10"/><circle cx="50" cy="120" r="8"/></g>
+<rect x="0" y="150" width="300" height="180" fill="#FBF8F1"/>
+<g font-family="Montserrat,Arial,sans-serif">
+<text x="16" y="184" font-weight="900" font-size="30" fill="#D2232A">3.12 crore</text><text x="16" y="200" font-weight="700" font-size="12" fill="#1A1A1A">vendors, by the Act’s 2.5% norm</text>
+<text x="16" y="236" font-weight="900" font-size="30" fill="#1B3A7A">₹3,000 cr</text><text x="16" y="252" font-weight="700" font-size="12" fill="#1A1A1A">a year from Nagpur’s vendors alone</text>
+<text x="16" y="288" font-weight="900" font-size="30" fill="#5E8C6A">55 lakh</text><text x="16" y="304" font-weight="700" font-size="12" fill="#1A1A1A">vendors now on digital payments</text>
+<text x="16" y="322" font-weight="600" font-size="9.5" fill="#555">Estimates; no official GDP share exists</text></g>
+<g stroke="#D9D2C2"><line x1="16" y1="212" x2="284" y2="212"/><line x1="16" y1="264" x2="284" y2="264"/></g>
+</svg>

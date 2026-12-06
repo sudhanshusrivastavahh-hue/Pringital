@@ -359,6 +359,11 @@ def paper_center_print4(E):
         lead_block = (f'<figure class="p4wide ill">{art(L["art"])}<figcaption>{esc(L.get("cap",""))}</figcaption></figure>'
                       f'<div class="p4r1w"><p class="copy p4c3 p4drop">{L["copy"]} {arrow(L["url"])}</p>'
                       f'<div class="p4also p4alsow"><div class="p4lab">LATEST</div><ul>{latest}</ul></div></div>')
+    elif L.get("portrait"):
+        briefs = "".join(f'<article class="p4bf"><h3>{a(u, esc(h))}</h3><p>{esc(t)} {arrow(u)}</p></article>' for h, t, u in L["briefs"])
+        lead_block = (f'<div class="p4rp"><figure class="p4pimg ill">{art(L["art"])}<figcaption>{esc(L.get("cap",""))}</figcaption></figure>'
+                      f'<div class="p4pr"><p class="copy p4drop">{L["copy"]} {arrow(L["url"])}</p>'
+                      f'<div class="p4also"><div class="p4lab">{esc(L.get("also_label","ALSO TODAY"))}</div>{briefs}</div></div></div>')
     elif L.get("three"):
         briefs = "".join(f'<article class="p4bf"><h3>{a(u, esc(h))}</h3><p>{esc(t)} {arrow(u)}</p></article>' for h, t, u in L["briefs"])
         lfill = fill(L.get("fill", []))
@@ -390,10 +395,15 @@ def paper_center_print4(E):
       <div class="p4hr"></div>
       {"" if E.get("feature_bottom") else feat}
       {"" if E.get("no_brief") else f'<div class="p4brief"><div class="p4lab p4bh">WORLD IN BRIEF</div>{duo}</div><div class="p4hr p4dbl"></div>'}
-      <article class="p4light"><div class="p4lfig"><figure class="ill">{art(H["art"])}<figcaption>Illustration: Pringital News</figcaption></figure>{fill(H.get("figfill", []))}</div>
-        <div><div class="p4k">{H["k"]}</div><h2>{a(H["url"], esc(H["h"]))}</h2><p class="copy p4cols">{H["copy"]} {arrow(H["url"])}</p></div>{('<div class="p4lrow">' + fill(H.get("fill", [])) + '</div>') if H.get("fill") else ""}</article>
+      {"" if E.get("no_human") else _light(E)}
       {('<div class="p4hr"></div>' + feat.replace('<div class="p4hr"></div>', '')) if E.get("feature_bottom") else ""}
     </section>'''
+
+
+def _light(E):
+    H = E["human"]
+    return f'''<article class="p4light"><div class="p4lfig"><figure class="ill">{art(H["art"])}<figcaption>Illustration: Pringital News</figcaption></figure>{fill(H.get("figfill", []))}</div>
+        <div><div class="p4k">{H["k"]}</div><h2>{a(H["url"], esc(H["h"]))}</h2><p class="copy p4cols">{H["copy"]} {arrow(H["url"])}</p></div>{('<div class="p4lrow">' + fill(H.get("fill", [])) + '</div>') if H.get("fill") else ""}</article>'''
 
 
 P4_CSS = """
@@ -459,6 +469,13 @@ html[data-mode="paper"] .p4c{display:flex;flex-direction:column;gap:0;color:var(
 .p4light > div + div .p4fill{display:grid;grid-template-columns:1fr 1fr;column-gap:14px}
 .p4light .p4fill .p4bf{border-bottom:0}
 .main.p4 .p4c > :last-child{flex:1}
+.p4rp{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:13px;flex:none}
+.p4pimg{margin:0;min-width:0}
+.p4pimg img{border:1px solid rgba(26,26,26,.3)}
+.p4pr{border-left:1px solid var(--nr);padding-left:13px;min-width:0;display:flex;flex-direction:column}
+.p4pr .copy{font-size:11.2px;line-height:1.4}
+.p4pr .copy + .copy{margin-top:6px;text-indent:1em}
+.p4pr .p4also{flex:1;display:flex;flex-direction:column;justify-content:space-between}
 .p4r1w{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:14px}
 .p4r1w .p4c3{columns:3;column-gap:14px;column-rule:1px solid var(--nr);font-size:11.2px;line-height:1.38}
 .p4alsow{border-top:0;margin-top:0;border-left:1px solid var(--nr);padding-left:12px}

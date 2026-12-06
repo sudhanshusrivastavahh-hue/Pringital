@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pringital News Bulletin · Sunday, 6 December 2026</title>
+<meta name="description" content="Pringital News four-minute bulletin, Sunday, 6 December 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap">
+<style>
+:root{--paper:#fff;--ink:#16202c;--muted:#55606e;--red:#D32F2F;--blue:#1F3F7A;--tint:#F3F6FB;--rule:#dde3ea;--hl:#FFF4C2;
+--font:Montserrat,"Segoe UI",Helvetica,Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:#EEF2F7;color:var(--ink);font-family:var(--font);padding:24px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+.wrap{max-width:720px;margin:0 auto;background:var(--paper);border-radius:16px;box-shadow:0 18px 50px -30px rgba(20,30,50,.5);padding:22px clamp(16px,4vw,32px) 28px;display:flex;flex-direction:column;gap:18px}
+.top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:3px solid var(--ink);padding-bottom:8px}
+.top .live{color:var(--red)}
+.mast{display:block;width:100%;height:auto}
+.title{display:flex;align-items:center;justify-content:center;gap:14px;border-top:1px solid var(--ink);border-bottom:3px double var(--ink);padding:8px 0}
+.title svg{width:64px;height:64px;flex:none}
+.title h1{margin:0;font-size:clamp(24px,5vw,34px);font-weight:800;letter-spacing:.02em;color:var(--blue)}
+.title h1 span{color:var(--red)}
+.player{background:linear-gradient(135deg,#FFF1EE,#FFF8E6 40%,#E9F6F4 75%,#E8EEF8);border:1.5px solid var(--red);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:12px}
+.prow{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.play{width:62px;height:62px;border-radius:50%;border:0;background:var(--red);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 6px 16px -6px rgba(211,47,47,.7)}
+.play:hover{background:var(--blue)}
+.play svg{width:26px;height:26px}
+.pmeta{flex:1;min-width:190px}
+.pmeta strong{display:block;font-size:15px;font-weight:800}
+.pmeta span{font-size:12.5px;font-weight:600;color:var(--muted)}
+.ctls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ctl{font:800 11.5px/1 var(--font);letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--ink);background:#fff;color:var(--ink);border-radius:20px;padding:8px 12px;cursor:pointer}
+.ctl:hover{background:var(--ink);color:#fff}
+.ctl[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
+label{font-size:12px;font-weight:600;color:var(--muted);display:flex;align-items:center;gap:6px}
+select{font:600 12px var(--font);padding:5px 6px;border:1px solid var(--rule);border-radius:6px;background:#fff;color:var(--ink);max-width:230px}
+.bar{height:6px;background:#F4C7C7;border-radius:3px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#FF6F61,#FFB300,#26A69A,#1F3F7A);transition:width .3s}
+.voice{font-size:12px;font-weight:700;color:var(--blue)}
+.note{margin:0;font-size:11.5px;font-weight:600;line-height:1.5;color:var(--muted)}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+h2{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin:0 0 6px;color:var(--red);border-bottom:1px solid var(--rule);padding-bottom:8px}
+.heads{border:2px solid var(--ink);border-radius:10px;padding:12px 16px}
+.heads ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:5px}
+.heads li{font-size:15px;font-weight:700;line-height:1.35}
+.t p{margin:0;padding:9px 12px;font-size:15.5px;line-height:1.65;border-left:3px solid transparent;border-radius:3px;transition:background .3s}
+.t p.on{background:var(--hl);border-left-color:var(--red)}
+.t .sec{display:block;font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:3px}
+.t a.dn{color:var(--blue);font-weight:800;text-decoration:none;margin-left:4px}
+.foot{font-size:12px;font-weight:600;line-height:1.5;color:var(--muted);border-top:3px double var(--ink);padding-top:10px;display:flex;flex-direction:column;gap:4px}
+.foot strong{color:var(--ink);letter-spacing:.06em;text-transform:uppercase}.foot strong span{color:var(--red)}
+.foot a{color:inherit}
+@media (prefers-reduced-motion:reduce){.t p,.bar i{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span>Sunday, 6 December 2026</span><span class="live">● Kanpur Special</span></div>
+  <img class="mast" src="img/masthead.jpg" alt="Pringital News: Credible like Print, Fast like Digital">
+  <div class="title"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6F61"/><stop offset=".35" stop-color="#FFB300"/><stop offset=".7" stop-color="#26A69A"/><stop offset="1" stop-color="#1F3F7A"/></linearGradient><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E53935"/><stop offset="1" stop-color="#1F3F7A"/></linearGradient></defs>
+<rect x="1" y="1" width="118" height="118" rx="16" fill="url(#g1)"/><rect x="7" y="7" width="106" height="106" rx="11" fill="#fff"/>
+<g transform="translate(46 26)"><rect x="6" y="0" width="16" height="30" rx="8" fill="url(#g2)"/><path d="M0 20q0 15 14 15t14-15" fill="none" stroke="#1F3F7A" stroke-width="3.4" stroke-linecap="round"/><rect x="12" y="35" width="4" height="9" fill="#1F3F7A"/><rect x="4" y="44" width="20" height="4" rx="2" fill="#1F3F7A"/></g>
+<g stroke-width="3.4" stroke-linecap="round" fill="none"><path d="M82 34q6 8 0 16" stroke="#FFB300"/><path d="M89 28q11 14 0 28" stroke="#26A69A"/><path d="M38 34q-6 8 0 16" stroke="#FFB300"/><path d="M31 28q-11 14 0 28" stroke="#26A69A"/></g>
+<rect x="28" y="86" width="64" height="18" rx="9" fill="#D32F2F"/><text x="60" y="99" font-family="Montserrat,Arial" font-size="10" font-weight="800" fill="#fff" text-anchor="middle">▶ 4 MIN</text></svg><h1>NEWS <span>BULLETIN</span></h1></div>
+
+  <section class="player" aria-label="Audio bulletin">
+    <div class="prow">
+      <button class="play" id="pnplay" type="button" aria-label="Play the bulletin"><svg id="pnico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="#fff"/></svg></button>
+      <div class="pmeta"><strong>Listen to today’s bulletin</strong><span id="pnstatus">About 3½ minutes · news starts right after the signature tune</span></div>
+    </div>
+    <audio id="pnaudio" src="sounds/bulletin.mp3" preload="auto" controls style="width:100%"></audio>
+  </section>
+
+  <section class="heads"><h2>The headlines</h2><ol><li>Crorepatis on the streets of Kanpur</li><li>Undone by their own PAN numbers</li><li>Crores of carts, one giant engine</li></ol></section>
+
+  <section class="t" id="script" aria-label="Transcript"><h2>Transcript</h2>
+<p>Namaskar, and welcome to Pringital News. Credible like print, fast like digital. This is your special bulletin for Sunday, the sixth of December, twenty twenty-six: the Kanpur file.</p>
+<p>First, the headlines. Two hundred and fifty-six small traders in Kanpur, from scrap dealers to snack sellers, turn out to be crorepatis. Their own PAN numbers gave them away. And a look at how big India&#x27;s street-vendor economy really is.</p>
+<p><span class="sec">The probe</span>A joint Income Tax and GST probe in Kanpur has unmasked two hundred and fifty-six small traders as crorepatis. They include scrap dealers, fruit sellers, rag-pickers, grocers, chemists and snack vendors. In Bekonganj, one scrap dealer bought three properties worth more than ten crore rupees in just two years. Officials say not one of them paid income tax. This probe was reported in July twenty twenty-one.<a class="dn" href="https://www.latestly.com/india/news/kanpur-over-250-paan-and-chaat-sellers-small-vendors-rag-pickers-turn-millionaires-by-evading-income-tax-and-gst-reveals-it-probe-2670501.html" target="_blank" rel="noopener" aria-label="Full story">↗</a></p>
+<p><span class="sec">The money</span>Together, the traders bought property worth about three hundred and seventy-five crore rupees in four years, in the city&#x27;s costliest areas, including Swaroop Nagar, Aryanagar and Birhana Road. They also picked up nearly six hundred and fifty bighas of farmland, from Bithoor to Farrukhabad.<a class="dn" href="https://kalingatv.com/offbeat/256-small-shopkeepers-paan-sellers-and-rag-pickers-found-to-be-crorepatis-in-kanpur/" target="_blank" rel="noopener" aria-label="Full story">↗</a></p>
+<p><span class="sec">Notable cases</span>Five paan-shop owners bought property worth five crore rupees during the Covid years. A snack seller on Mall Road pays one lakh twenty-five thousand rupees a month in rent for his carts. Several rag-pickers own three cars or more, and two sanitation workers built up property worth over ten crore rupees.<a class="dn" href="https://www.buzinessbytes.com/business/kanpur-small-pan-samosa-vendor-become-millionaires-by/" target="_blank" rel="noopener" aria-label="Full story">↗</a></p>
+<p><span class="sec">How they were caught</span>Most lived modestly, put property in the names of brothers, sisters and uncles, and banked with small co-operative lenders. Their undoing was their own PAN numbers on government documents. Big-data software matched those records with property and bank data, and the trail led to two hundred and fifty-six names. All of them have been questioned.<a class="dn" href="https://www.storypick.com/?p=454589" target="_blank" rel="noopener" aria-label="Full story">↗</a></p>
+<p><span class="sec">Been here before</span>In twenty nineteen, tax officials in Aligarh found a modest roadside snack shop with a turnover of more than sixty lakh rupees a year, and no GST registration. And in Karnataka last year, thousands of small traders received GST notices based on their UPI payments.<a class="dn" href="https://www.business-standard.com/amp/article/news-ani/rs-60-lakh-annual-turnover-of-this-kachorivala-in-up-stuns-tax-police-119062501035_1.html" target="_blank" rel="noopener" aria-label="Full story">↗</a></p>
+<p><span class="sec">The bigger picture</span>Kanpur&#x27;s crorepatis are the exception. The Street Vendors Act assumes vendors make up two and a half per cent of the urban population, about three crore people on twenty eleven census figures. Vending provides fourteen per cent of non-farm urban informal jobs. No official figure captures the sector&#x27;s share of GDP, because most of it goes unrecorded. The PM SVANidhi scheme has lent over seventeen thousand eight hundred crore rupees to about seventy-six lakh vendors and brought fifty-five lakh onto digital payments. Recorded sales could turn this invisible engine into measured growth.<a class="dn" href="https://www.deccanherald.com/india/evicted-neglected-omitted-the-story-of-street-vendors-1129409.html" target="_blank" rel="noopener" aria-label="Full story">↗</a></p>
+<p>That&#x27;s the Kanpur file for now. For links to every story, open today&#x27;s page at pringital dot com. Thank you for listening to Pringital News.</p>
+  </section>
+
+  <div class="foot">
+    <strong>A Journalism Initiative by <span>Sudhanshu Srivastava</span></strong>
+    <span><a href="/today/">Today’s edition</a> · <a href="/archive/">Archive</a> · <a href="/">pringital.com</a></span>
+  </div>
+</div>
+
+<script id="pnBulletinAudio">{const a=document.getElementById('pnaudio'),b=document.getElementById('pnplay'),ic=document.getElementById('pnico');const P='<path d="M7 4l13 8-13 8z" fill="#fff"/>',Q='<path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="#fff"/>';b.onclick=()=>{a.paused?a.play():a.pause()};a.addEventListener('play',()=>ic.innerHTML=Q);a.addEventListener('pause',()=>ic.innerHTML=P);}</script></body>
+</html>
